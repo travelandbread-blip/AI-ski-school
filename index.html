@@ -3,119 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>已走在滑雪路上｜Ski On The Way 中文滑雪學校</title>
+<title>走在滑雪的路上｜白馬中文滑雪教學</title>
+<meta name="description" content="住在長野的台灣人，帶你認識白馬的雪。中文滑雪教練、SKI/SB 私人課程、白馬揪團、Freeski 進階課程。">
 <style>
   :root{
     --navy:#0f3b5f; --blue:#1f6fa8; --ice:#eaf4fb; --line:#d6e6f2;
-    --text:#1d2b36; --muted:#5b6b78; --white:#fff; --accent:#f2a33a;
+    --text:#1d2b36; --muted:#5b6b78; --white:#fff; --accent:#f2a33a; --line-green:#06c755;
   }
   *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--text);background:#f7fbfe;line-height:1.6}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--text);background:#f7fbfe;line-height:1.65}
   a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
   .wrap{max-width:1240px;margin:0 auto;padding:0 24px}
 
   /* Header */
   header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
   .nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
   .brand{display:flex;align-items:center;gap:12px}
-  .brand-name{font-weight:700;font-size:22px;color:var(--navy);line-height:1.1}
+  .brand-name{font-weight:800;font-size:21px;color:var(--navy);line-height:1.15}
   .brand-sub{font-size:13px;color:var(--muted)}
-  nav ul{display:flex;gap:30px;list-style:none;font-size:15px}
+  nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
   nav a{padding:26px 0 24px;border-bottom:2px solid transparent}
-  nav a.active,nav a:hover{color:var(--navy);font-weight:700;border-color:var(--navy)}
-  .lang{border:1px solid var(--line);border-radius:8px;padding:7px 12px;font-size:14px;display:flex;gap:6px;align-items:center;white-space:nowrap}
+  nav a:hover{color:var(--navy);font-weight:700;border-color:var(--navy)}
+  .btn-line{background:var(--line-green);color:#fff;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:700;white-space:nowrap}
 
   /* Hero */
-  .hero{position:relative;height:420px;overflow:hidden;color:var(--white)}
-  .hero svg.bg{position:absolute;inset:0;width:100%;height:100%}
-  .hero-inner{position:relative;padding-top:56px}
-  .hero h1{font-size:52px;line-height:1.2;font-weight:800;letter-spacing:2px;text-shadow:0 2px 12px rgba(0,0,0,.25)}
-  .hero p{margin-top:16px;font-size:17px;letter-spacing:1px;text-shadow:0 1px 6px rgba(0,0,0,.3)}
-  .search{margin-top:28px;display:flex;background:var(--white);border-radius:10px;padding:6px;max-width:720px;box-shadow:0 8px 24px rgba(0,0,0,.15)}
-  .search select,.search input{border:0;outline:0;font:inherit;font-size:15px;color:var(--text);padding:10px 14px;background:transparent;flex:1;border-right:1px solid var(--line)}
-  .search button{background:var(--navy);color:var(--white);border:0;border-radius:8px;padding:0 28px;font:inherit;font-weight:700;cursor:pointer}
+  .hero{position:relative;height:540px;color:var(--white);background:url(assets/img/iwatake.jpg) center 35%/cover}
+  .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,30,50,.72),rgba(8,30,50,.25) 60%,rgba(8,30,50,0))}
+  .hero-inner{position:relative;padding-top:64px}
+  .hero .eyebrow{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:3px 14px;font-size:14px;letter-spacing:1px}
+  .hero h1{font-size:50px;line-height:1.25;font-weight:800;letter-spacing:2px;margin-top:14px}
+  .hero p{margin-top:14px;font-size:17px;letter-spacing:.5px;max-width:560px}
+  .hero-badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .hero-badges span{background:rgba(255,255,255,.92);color:var(--navy);font-size:13px;font-weight:700;border-radius:6px;padding:4px 10px}
+  .hero-cta{display:flex;gap:12px;margin-top:26px}
+  .hero-cta a{border-radius:10px;padding:13px 26px;font-weight:700}
+  .hero-cta .primary{background:var(--accent);color:#3a2300}
+  .hero-cta .ghost{border:1.5px solid #fff}
 
   /* Quick cards */
-  .quick{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:36px}
-  .qcard{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:26px 12px;text-align:center;transition:.2s}
-  .qcard:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(15,59,95,.1)}
-  .qcard svg{width:46px;height:46px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .qcard h3{font-size:18px;margin-top:12px}
-  .qcard small{color:var(--muted);font-size:14px}
+  .quick{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:-44px;position:relative}
+  .qcard{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:22px 10px;text-align:center;transition:.2s;box-shadow:0 6px 18px rgba(15,59,95,.06)}
+  .qcard:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,59,95,.12)}
+  .qcard svg{width:42px;height:42px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .qcard h3{font-size:17px;margin-top:10px}
+  .qcard small{color:var(--muted);font-size:13px}
 
-  /* Section */
-  section.block{margin-top:64px}
-  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:22px}
+  /* Sections */
+  section.block{margin-top:72px}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:22px;gap:16px}
   .sec-head h2{font-size:30px}
   .sec-head p{color:var(--muted)}
   .btn-outline{border:1.5px solid var(--navy);color:var(--navy);border-radius:10px;padding:9px 20px;font-weight:600;white-space:nowrap}
+  .card{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .pic{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .tag{display:inline-block;background:var(--ice);color:var(--navy);font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px}
 
-  .courses{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-  .course{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  .course .pic{height:150px;position:relative}
-  .course .tag{position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);color:var(--navy);font-size:12px;font-weight:700;padding:2px 10px;border-radius:20px}
-  .course .body{padding:14px 16px}
-  .course h3{font-size:17px;display:flex;justify-content:space-between}
-  .course .meta{display:flex;gap:14px;color:var(--muted);font-size:14px;margin-top:4px}
+  /* Courses */
+  .courses{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .course .body{padding:18px 20px 20px}
+  .course h3{font-size:20px;margin:8px 0 4px}
+  .course .for{color:var(--muted);font-size:14px;min-height:46px}
+  .course dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;margin:12px 0;padding:12px 0;border-top:1px dashed var(--line);border-bottom:1px dashed var(--line)}
+  .course dt{color:var(--muted)}
+  .price{font-size:22px;font-weight:800;color:var(--navy)}
+  .price small{font-size:13px;color:var(--muted);font-weight:400}
+  .course .more{display:block;margin-top:12px;color:var(--blue);font-weight:700;font-size:14px}
+  .season{margin-top:16px;background:var(--ice);border-radius:10px;padding:12px 18px;font-size:14px;color:var(--navy)}
+
+  /* Course intro */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .steps>div{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:20px}
+  .steps span{color:var(--blue);font-weight:700;font-size:13px;letter-spacing:1px}
+  .steps h3{font-size:19px;margin:4px 0 6px}
+  .steps p{color:var(--muted);font-size:14px}
+  .flow{display:grid;grid-template-columns:repeat(5,1fr);background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .flow div{padding:16px;font-size:14px;border-right:1px solid var(--line)}
+  .flow div:last-child{border-right:0}
+  .flow b{display:block;color:var(--navy)}
+  .flow-title{font-weight:700;margin:28px 0 10px;font-size:18px}
 
   /* Resorts */
-  .resorts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .resort{border-radius:12px;height:170px;padding:20px;color:var(--white);display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
-  .resort h3{font-size:22px}
-  .resort span{font-size:14px;opacity:.9}
+  .resorts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .resort{position:relative;border-radius:12px;overflow:hidden;color:#fff;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;background-size:cover;background-position:center}
+  .resort::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,35,58,.9),rgba(10,35,58,.05) 70%)}
+  .resort>*{position:relative}
+  .resort h3{font-size:20px}
+  .resort p{font-size:13px;opacity:.92}
+  .resort .stars{font-size:12px;margin-top:6px;display:flex;gap:10px;flex-wrap:wrap}
+  .resort .badge{position:absolute;top:12px;left:12px;background:var(--accent);color:#3a2300;font-size:12px;font-weight:700;border-radius:20px;padding:2px 10px}
 
-  /* Why us */
-  .why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .why div{background:var(--ice);border-radius:12px;padding:24px}
-  .why b{display:block;font-size:30px;color:var(--navy)}
+  /* Safety */
+  .safety{display:grid;grid-template-columns:1.1fr 2fr;gap:20px}
+  .safety .feature img{aspect-ratio:4/3;object-fit:cover}
+  .safety .feature .body{padding:16px 20px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .info{background:var(--ice);border-radius:12px;padding:18px 20px}
+  .info h3{font-size:16px;margin-bottom:6px}
+  .info p{color:var(--muted);font-size:14px}
+
+  /* Tips */
+  .articles{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .article .body{padding:14px 18px 18px}
+  .article h3{font-size:16px;margin:6px 0 4px}
+  .article p{color:var(--muted);font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 
   /* Coaches */
   .coaches{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .coach{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:22px;text-align:center}
-  .avatar{width:84px;height:84px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:30px;color:var(--white);font-weight:700}
-  .coach small{display:block;color:var(--muted)}
+  .coach{padding:22px;text-align:center}
+  .avatar{width:96px;height:96px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:32px;color:var(--white);font-weight:700;object-fit:cover}
+  .coach h3{font-size:18px}
+  .coach small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+  .coach p{color:var(--muted);font-size:13px;text-align:left;margin-top:10px}
   .chip{display:inline-block;background:var(--ice);color:var(--navy);font-size:12px;padding:2px 10px;border-radius:20px;margin:6px 2px 0}
 
-
-  .steps,.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-  .steps div{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:22px}
-  .steps span{color:var(--blue);font-weight:700;font-size:13px;letter-spacing:1px}
-  .steps h3{font-size:20px;margin:4px 0 6px}
-  .steps p,.info p{color:var(--muted);font-size:14px}
-  .info{background:var(--ice);border-radius:12px;padding:22px}
-  .info h3{font-size:17px;margin-bottom:6px}
-  .articles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .article{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
-  .article .pic{height:140px}
-  .article .body{padding:14px 16px}
-  .article small{color:var(--blue);font-weight:700}
-  .article h3{font-size:16px}
+  /* FAQ */
   .faq{display:grid;gap:10px}
   .faq details{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
   .faq summary{font-weight:700;cursor:pointer}
-  .faq p{color:var(--muted);margin-top:8px}
+  .faq p{color:var(--muted);margin-top:8px;font-size:15px}
 
   /* CTA + footer */
-  .cta{margin-top:64px;background:linear-gradient(120deg,var(--navy),var(--blue));color:var(--white);border-radius:16px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+  .cta{margin-top:72px;background:linear-gradient(120deg,var(--navy),var(--blue));color:var(--white);border-radius:16px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:20px}
   .cta h2{font-size:28px}
-  .cta a{background:var(--accent);color:#3a2300;font-weight:700;padding:14px 30px;border-radius:10px;white-space:nowrap}
-  footer{margin-top:64px;background:var(--navy);color:#cfe0ee;padding:36px 0;font-size:14px}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
+  .cta .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .cta a{background:var(--accent);color:#3a2300;font-weight:700;padding:14px 26px;border-radius:10px;white-space:nowrap}
+  .cta a.line{background:var(--line-green);color:#fff}
+  footer{margin-top:72px;background:var(--navy);color:#cfe0ee;padding:40px 0;font-size:14px}
+  footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px}
+  footer b{color:#fff;display:block;margin-bottom:6px}
+  footer a:hover{color:#fff;text-decoration:underline}
+  .copy{text-align:center;color:#8fb0c8;font-size:13px;margin-top:28px}
 
-  @media (max-width:1000px){
+  @media (max-width:1100px){
     nav ul{display:none}
-    .courses{grid-template-columns:repeat(2,1fr)}
-    .resorts,.why,.coaches,.steps,.grid4,.articles{grid-template-columns:repeat(2,1fr)}
-    .quick{grid-template-columns:repeat(4,1fr)}
+    .quick{grid-template-columns:repeat(4,1fr);margin-top:24px}
+    .courses,.articles{grid-template-columns:repeat(2,1fr)}
+    .resorts,.steps,.coaches{grid-template-columns:repeat(2,1fr)}
+    .safety{grid-template-columns:1fr}
+    .flow{grid-template-columns:1fr}
+    .flow div{border-right:0;border-bottom:1px solid var(--line)}
     .hero h1{font-size:38px}
   }
-  @media (max-width:600px){
+  @media (max-width:640px){
     .quick{grid-template-columns:repeat(2,1fr)}
-    .courses,.resorts,.why,.coaches,.steps,.grid4,.articles{grid-template-columns:1fr}
-    .search{flex-direction:column}
-    .search select,.search input{border-right:0;border-bottom:1px solid var(--line)}
-    .search button{padding:12px}
+    .courses,.articles,.resorts,.steps,.coaches,.grid2{grid-template-columns:1fr}
+    .sec-head{flex-direction:column;align-items:flex-start}
+    .hero{height:auto;padding-bottom:48px}
+    .hero h1{font-size:32px}
     .cta{flex-direction:column;text-align:center}
+    footer .wrap{grid-template-columns:1fr}
   }
 </style>
 </head>
@@ -123,14 +161,14 @@
 
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#">
-      <svg width="52" height="40" viewBox="0 0 52 40" fill="none" stroke="#0f3b5f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <a class="brand" href="#top">
+      <svg width="50" height="38" viewBox="0 0 52 40" fill="none" stroke="#0f3b5f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
         <path d="M2 36 L18 10 L26 22 L34 6 L50 36"/><path d="M30 13 L34 6 L38 13"/>
         <path d="M8 38 Q26 30 46 38" stroke="#1f6fa8" stroke-width="2"/>
       </svg>
       <div>
-        <div class="brand-name">Ski On The Way</div>
-        <div class="brand-sub">已走在滑雪路上・中文滑雪學校</div>
+        <div class="brand-name">走在滑雪的路上</div>
+        <div class="brand-sub">Ski On The Way・白馬中文滑雪教學</div>
       </div>
     </a>
     <nav>
@@ -144,179 +182,229 @@
         <li><a href="#faq">常見問題</a></li>
       </ul>
     </nav>
-    <div class="lang">🌐 繁體中文 ▾</div>
+    <a class="btn-line" href="https://line.me/R/ti/p/@travelandbread" target="_blank" rel="noopener">LINE 詢問</a>
   </div>
 </header>
 
-<!-- Hero: illustrated snowy mountains (placeholder until real photos are provided) -->
-<section class="hero">
-  <svg class="bg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice">
-    <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d7cc0"/><stop offset="1" stop-color="#a9d3f0"/></linearGradient>
-      <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c9dcea"/></linearGradient>
-      <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f9fd"/><stop offset="1" stop-color="#b7cfe2"/></linearGradient>
-    </defs>
-    <rect width="1440" height="420" fill="url(#sky)"/>
-    <path d="M0 260 L180 170 L320 230 L520 120 L700 220 L860 140 L1040 210 L1240 100 L1440 190 L1440 420 L0 420Z" fill="#8fb3cf" opacity=".7"/>
-    <path d="M500 420 L900 110 L1000 170 L1080 80 L1440 300 L1440 420Z" fill="url(#m1)"/>
-    <path d="M900 110 L960 160 L930 170 L990 200 L1000 170 Z M1080 80 L1120 130 L1100 140 L1150 160 Z" fill="#9bb7cc" opacity=".6"/>
-    <path d="M0 420 L0 330 L260 250 L520 330 L760 270 L1100 380 L1440 320 L1440 420Z" fill="url(#m2)"/>
-    <g fill="#244d3a" opacity=".85">
-      <path d="M120 330 l14 -40 l14 40z"/><path d="M150 335 l12 -34 l12 34z"/><path d="M1220 360 l14 -40 l14 40z"/><path d="M1250 365 l11 -30 l11 30z"/><path d="M1290 358 l13 -36 l13 36z"/>
-    </g>
-    <path d="M1060 140 C 1000 220, 1120 260, 980 330 S 900 400, 860 420" stroke="#fff" stroke-width="3" fill="none" stroke-dasharray="4 8" opacity=".9"/>
-    <g fill="#fff" opacity=".85"><circle cx="300" cy="60" r="2"/><circle cx="420" cy="110" r="1.5"/><circle cx="640" cy="40" r="2"/><circle cx="760" cy="90" r="1.5"/><circle cx="1180" cy="40" r="2"/><circle cx="1340" cy="80" r="1.5"/></g>
-  </svg>
+<section class="hero" id="top">
   <div class="wrap hero-inner">
-    <h1>用中文，安心學滑雪<br>在日本的粉雪上起步</h1>
-    <p>專業中文教練・小班制教學・單板 / 雙板・兒童到成人<br>從第一次穿上雪板開始，陪你走在滑雪的路上。</p>
-    <form class="search" onsubmit="return false">
-      <select><option>選擇雪場</option><option>北海道・二世谷</option><option>北海道・留壽都</option><option>長野・白馬</option><option>新潟・苗場</option></select>
-      <select><option>單板 / 雙板</option><option>單板 Snowboard</option><option>雙板 Ski</option></select>
-      <input type="text" placeholder="上課日期">
-      <button>查詢課程</button>
-    </form>
+    <span class="eyebrow">長野・白馬 ｜ 雪季 12 月初～4 月底</span>
+    <h1>住在長野的台灣人<br>帶你用中文學滑雪</h1>
+    <p>從第一次穿上雪鞋，到衝樹林、滑鬆雪。專業證照中文教練小班制教學，SKI 雙板 / SB 單板都可以，在白馬安心走上滑雪的路。</p>
+    <div class="hero-badges">
+      <span>NZSIA Ski Lv2</span><span>CSIA / CASI 證照教練</span><span>最多 1:4 小班制</span><span>雪場接送</span>
+    </div>
+    <div class="hero-cta">
+      <a class="primary" href="#courses">查看滑雪課程</a>
+      <a class="ghost" href="#intro">報名流程</a>
+    </div>
   </div>
 </section>
 
 <main class="wrap">
-  <!-- Quick links -->
   <div class="quick">
-    <a class="qcard" href="#courses">
-      <svg viewBox="0 0 48 48"><circle cx="28" cy="8" r="4"/><path d="M26 14 L18 26 L28 30 L24 40"/><path d="M18 26 L12 34"/><path d="M8 42 L40 34"/></svg>
-      <h3>滑雪課程</h3><small>團體・私人・兒童</small></a>
-    <a class="qcard" href="#safety">
-      <svg viewBox="0 0 48 48"><path d="M24 5 L40 11 V23 C40 33 33 40 24 43 C15 40 8 33 8 23 V11Z"/><path d="M17 24 l5 5 l9 -10"/></svg>
-      <h3>滑雪安全</h3><small>護具・規則・防傷</small></a>
-    <a class="qcard" href="#tips">
-      <svg viewBox="0 0 48 48"><path d="M24 6 a12 12 0 0 1 7 21.7 V33 H17 v-5.3 A12 12 0 0 1 24 6z"/><path d="M18 38 H30 M20 43 H28"/></svg>
-      <h3>滑雪小知識</h3><small>穿搭・天氣・雪況</small></a>
-    <a class="qcard" href="#resorts">
-      <svg viewBox="0 0 48 48"><path d="M4 40 L18 14 L26 26 L32 18 L44 40Z"/><path d="M14 22 L18 14 L22 22"/></svg>
-      <h3>滑雪場介紹</h3><small>北海道・長野・新潟</small></a>
-    <a class="qcard" href="#intro">
-      <svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M17 16 H31 M17 24 H31 M17 32 H25"/></svg>
-      <h3>課程介紹</h3><small>程度・流程・內容</small></a>
-    <a class="qcard" href="#coaches">
-      <svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42 C10 30 38 30 38 42"/></svg>
-      <h3>教練介紹</h3><small>中文・證照・經驗</small></a>
-    <a class="qcard" href="#faq">
-      <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M19 19 a5 5 0 1 1 7 5 c-2 1 -2 2 -2 4"/><circle cx="24" cy="34" r="1" fill="#0f3b5f"/></svg>
-      <h3>常見問題</h3><small>預約・取消・保險</small></a>
+    <a class="qcard" href="#courses"><svg viewBox="0 0 48 48"><circle cx="28" cy="8" r="4"/><path d="M26 14 L18 26 L28 30 L24 40"/><path d="M18 26 L12 34"/><path d="M8 42 L40 34"/></svg><h3>滑雪課程</h3><small>揪團・私人・Freeski</small></a>
+    <a class="qcard" href="#safety"><svg viewBox="0 0 48 48"><path d="M24 5 L40 11 V23 C40 33 33 40 24 43 C15 40 8 33 8 23 V11Z"/><path d="M17 24 l5 5 l9 -10"/></svg><h3>滑雪安全</h3><small>護具・保險・防傷</small></a>
+    <a class="qcard" href="#tips"><svg viewBox="0 0 48 48"><path d="M24 6 a12 12 0 0 1 7 21.7 V33 H17 v-5.3 A12 12 0 0 1 24 6z"/><path d="M18 38 H30 M20 43 H28"/></svg><h3>滑雪小知識</h3><small>新手指南・交通</small></a>
+    <a class="qcard" href="#resorts"><svg viewBox="0 0 48 48"><path d="M4 40 L18 14 L26 26 L32 18 L44 40Z"/><path d="M14 22 L18 14 L22 22"/></svg><h3>滑雪場介紹</h3><small>乘鞍・岩岳・八方</small></a>
+    <a class="qcard" href="#intro"><svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M17 16 H31 M17 24 H31 M17 32 H25"/></svg><h3>課程介紹</h3><small>程度・內容・流程</small></a>
+    <a class="qcard" href="#coaches"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42 C10 30 38 30 38 42"/></svg><h3>教練介紹</h3><small>4 位證照教練</small></a>
+    <a class="qcard" href="#faq"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M19 19 a5 5 0 1 1 7 5 c-2 1 -2 2 -2 4"/><circle cx="24" cy="34" r="1" fill="#0f3b5f"/></svg><h3>常見問題</h3><small>付款・取消・裝備</small></a>
   </div>
 
-  <!-- Courses -->
+  <!-- 滑雪課程 -->
   <section class="block" id="courses">
     <div class="sec-head">
-      <div><h2>滑雪課程</h2><p>從零基礎到粉雪滑行，找到最適合你的課程。</p></div>
-      <a class="btn-outline" href="#">瀏覽所有課程 ›</a>
+      <div><h2>滑雪課程</h2><p>第一次滑雪、想更進步、還是想挑戰鬆雪與公園，都有適合你的課程。</p></div>
+      <a class="btn-outline" href="https://sukiontheway.com/service/" target="_blank" rel="noopener">完整課程資訊 ›</a>
     </div>
     <div class="courses">
-      <a class="course" href="#"><div class="pic" style="background:linear-gradient(160deg,#9fd0f2,#e9f5ff 60%,#ffffff)"><span class="tag">初學推薦</span></div>
-        <div class="body"><h3>單板初學團體班 <span>›</span></h3><div class="meta"><span>⏱ 半日 / 全日</span><span>⛷ 入門</span></div></div></a>
-      <a class="course" href="#"><div class="pic" style="background:linear-gradient(160deg,#7db7e0,#d9ecfa 55%,#fff)"><span class="tag">初學推薦</span></div>
-        <div class="body"><h3>雙板初學團體班 <span>›</span></h3><div class="meta"><span>⏱ 半日 / 全日</span><span>⛷ 入門</span></div></div></a>
-      <a class="course" href="#"><div class="pic" style="background:linear-gradient(160deg,#f5c58a,#fde9cf 55%,#fff)"><span class="tag">4–12 歲</span></div>
-        <div class="body"><h3>兒童滑雪班 <span>›</span></h3><div class="meta"><span>⏱ 2–3 小時</span><span>⛷ 入門～初級</span></div></div></a>
-      <a class="course" href="#"><div class="pic" style="background:linear-gradient(160deg,#4f8fc2,#c4def2 55%,#fff)"><span class="tag">一對一</span></div>
-        <div class="body"><h3>私人課程 <span>›</span></h3><div class="meta"><span>⏱ 依需求</span><span>⛷ 全程度</span></div></div></a>
-      <a class="course" href="#"><div class="pic" style="background:linear-gradient(160deg,#1f4f7a,#6fa3cc 55%,#e8f3fb)"><span class="tag">進階</span></div>
-        <div class="body"><h3>粉雪・樹林進階 <span>›</span></h3><div class="meta"><span>⏱ 全日</span><span>⛷ 中～高級</span></div></div></a>
+      <article class="card course">
+        <img class="pic" src="assets/img/norikura.jpg" alt="白馬乘鞍溫泉滑雪場雪景">
+        <div class="body">
+          <span class="tag">第一次滑雪推薦</span>
+          <h3>白馬揪團・4 人行</h3>
+          <p class="for">全包式行程：長野－白馬包車、民宿住宿、雪具與 3 天全日滑雪課程，從 0 開始學。</p>
+          <dl>
+            <dt>行程</dt><dd>5 天 4 夜（3 天全日課程）</dd>
+            <dt>地點</dt><dd>白馬乘鞍</dd>
+            <dt>師生比</dt><dd>最多 1：4</dd>
+          </dl>
+          <div class="price">¥178,000 <small>／人（4 人同行）</small></div>
+          <a class="more" href="https://sukiontheway.com/service/lesson-first-time/" target="_blank" rel="noopener">查看行程內容 ›</a>
+        </div>
+      </article>
+      <article class="card course">
+        <img class="pic" src="assets/img/why-coach.jpg" alt="為什麼需要請滑雪教練">
+        <div class="body">
+          <span class="tag">SKI / SB</span>
+          <h3>私人課程 Private Lesson</h3>
+          <p class="for">配合你的時間，從基礎到進階、修正滑行姿勢，最有效率的學習方式。</p>
+          <dl>
+            <dt>時間</dt><dd>半天 2.5hr／全天 6hr／夜場 2.5hr</dd>
+            <dt>地點</dt><dd>白馬乘鞍為主（其他地區可安排）</dd>
+            <dt>師生比</dt><dd>最多 1：4，含接送服務</dd>
+          </dl>
+          <div class="price">¥45,000 起 <small>半天／全天 ¥70,000</small></div>
+          <a class="more" href="https://sukiontheway.com/service/ski-snowboard-private-lesson/" target="_blank" rel="noopener">查看課程內容 ›</a>
+        </div>
+      </article>
+      <article class="card course">
+        <img class="pic" src="assets/img/freeski-camp.jpg" alt="白馬 Free Ski Camp 上課情形">
+        <div class="body">
+          <span class="tag">中高級</span>
+          <h3>Freeski・Mogul／Backcountry 嚮導</h3>
+          <p class="for">紅線可併腿下山的雪友，一起挑戰鬆雪、樹林、公園跳台與饅頭。</p>
+          <dl>
+            <dt>內容</dt><dd>FreeRide／Park／Backcountry 翻譯</dd>
+            <dt>地點</dt><dd>五龍＆47、白馬乘鞍、栂池、八方</dd>
+            <dt>師生比</dt><dd>最多 1：2</dd>
+          </dl>
+          <div class="price">¥30,000 起 <small>半天／全天 ¥55,000</small></div>
+          <a class="more" href="https://sukiontheway.com/service/freeski-backcountry/" target="_blank" rel="noopener">查看課程內容 ›</a>
+        </div>
+      </article>
     </div>
+    <div class="season">📅 開課期間：雪場開始營業（約 12 月初）～雪季結束（4 月底、5 月初）。4 月依雪況可能移至北海道中山峠或長野志賀高原。</div>
   </section>
 
-  <!-- Course intro -->
-  <section class="block" id="intro">
-    <div class="sec-head"><div><h2>課程介紹</h2><p>依程度循序漸進，每一堂課都有明確目標。</p></div></div>
-    <div class="steps">
-      <div><span>STEP 1</span><h3>入門</h3><p>認識裝備、穿脫雪板、平地移動與安全跌倒。</p></div>
-      <div><span>STEP 2</span><h3>初級</h3><p>綠線緩坡滑行、煞車與基本轉彎，學會搭纜車。</p></div>
-      <div><span>STEP 3</span><h3>中級</h3><p>連續轉彎、控制速度，挑戰紅線中級雪道。</p></div>
-      <div><span>STEP 4</span><h3>進階</h3><p>刻滑、粉雪與樹林滑行，享受日本頂級雪況。</p></div>
-    </div>
-  </section>
-
-  <!-- Resorts -->
-  <section class="block" id="resorts">
-    <div class="sec-head">
-      <div><h2>滑雪場介紹</h2><p>日本人氣粉雪雪場，中文教練現地教學。</p></div>
-      <a class="btn-outline" href="#">雪場介紹 ›</a>
-    </div>
-    <div class="resorts">
-      <div class="resort" style="background:linear-gradient(0deg,rgba(15,59,95,.85),rgba(15,59,95,.1)),linear-gradient(150deg,#bfe0f7,#ffffff)"><h3>北海道・二世谷</h3><span>世界級粉雪・雪季 12 月～4 月</span></div>
-      <div class="resort" style="background:linear-gradient(0deg,rgba(15,59,95,.85),rgba(15,59,95,.1)),linear-gradient(150deg,#a6cde9,#f2f8fc)"><h3>北海道・留壽都</h3><span>三座山相連・適合家庭</span></div>
-      <div class="resort" style="background:linear-gradient(0deg,rgba(15,59,95,.85),rgba(15,59,95,.1)),linear-gradient(150deg,#8cbbe0,#eaf4fb)"><h3>長野・白馬</h3><span>北阿爾卑斯山景・多雪場選擇</span></div>
-    </div>
-  </section>
-
-  <!-- Safety -->
+  <!-- 滑雪安全 -->
   <section class="block" id="safety">
     <div class="sec-head">
-      <div><h2>滑雪安全</h2><p>安全是最重要的第一課。</p></div>
-      <a class="btn-outline" href="#">完整安全須知 ›</a>
+      <div><h2>滑雪安全</h2><p>滑雪是項極限運動，有專業教練指導，學得更安全也更順利。</p></div>
+      <a class="btn-outline" href="https://sukiontheway.com/lesson-prepare/" target="_blank" rel="noopener">滑雪準備須知 ›</a>
     </div>
-    <div class="grid4">
-      <div class="info"><h3>🪖 護具一定要戴</h3><p>安全帽、護臀、護腕，初學者特別建議全套配備。</p></div>
-      <div class="info"><h3>🚦 雪場行進規則</h3><p>下方滑行者有優先權，停下時請靠雪道邊緣。</p></div>
-      <div class="info"><h3>🚡 纜車搭乘須知</h3><p>上下纜車前確認雪板方向，安全桿到站前再打開。</p></div>
-      <div class="info"><h3>🧊 天候與體能</h3><p>注意低溫、暴風雪與高山症狀，適時休息補水。</p></div>
+    <div class="safety">
+      <a class="card feature" href="https://sukiontheway.com/ski-sb-injuried/" target="_blank" rel="noopener">
+        <img src="assets/img/injury.jpg" alt="滑雪是否很危險容易受傷">
+        <div class="body"><span class="tag">新手必讀</span><h3 style="margin-top:6px">滑雪是否很危險／容易受傷？</h3><p style="color:var(--muted);font-size:14px">常聽說滑雪是極限運動，到底危不危險？一起來看怎麼降低受傷風險。</p></div>
+      </a>
+      <div class="grid2">
+        <div class="info"><h3>🪖 護具與安全帽</h3><p>安全帽建議一定要租借；怕摔可準備護腕、護臀、護膝。安全帽內可戴薄毛帽，更貼合也更保暖。</p></div>
+        <div class="info"><h3>🥽 風鏡與防風</h3><p>風鏡是必備品，雪場多半不出租，請自行購買並確認貼合臉型（可選 Asian fit）。圍脖、面罩防風也防曬。</p></div>
+        <div class="info"><h3>👢 雪鞋要合腳</h3><p>穿滑雪襪試穿，鎖緊後腳不能前後滑動、腳踝不浮起，腳尖微微碰到前方即可。太大太小都容易受傷。</p></div>
+        <div class="info"><h3>🧾 一定要保險</h3><p>滑雪伴隨運動傷害風險，雪場狀況多，建議出發前投保含滑雪活動的旅遊平安險。</p></div>
+      </div>
     </div>
   </section>
 
-  <!-- Tips -->
+  <!-- 滑雪小知識 -->
   <section class="block" id="tips">
     <div class="sec-head">
-      <div><h2>滑雪小知識</h2><p>出發前先看，滑雪更輕鬆。</p></div>
-      <a class="btn-outline" href="#">看更多文章 ›</a>
+      <div><h2>滑雪小知識</h2><p>來自部落格「走在滑雪的路上」的新手指南與白馬攻略。</p></div>
+      <a class="btn-outline" href="https://sukiontheway.com/" target="_blank" rel="noopener">看更多文章 ›</a>
     </div>
     <div class="articles">
-      <a class="article" href="#"><div class="pic" style="background:linear-gradient(150deg,#bfe0f7,#fff)"></div><div class="body"><small>穿搭</small><h3>第一次滑雪要穿什麼？洋蔥式穿搭全攻略</h3></div></a>
-      <a class="article" href="#"><div class="pic" style="background:linear-gradient(150deg,#f5c58a,#fff)"></div><div class="body"><small>入門</small><h3>單板還是雙板？新手怎麼選</h3></div></a>
-      <a class="article" href="#"><div class="pic" style="background:linear-gradient(150deg,#7db7e0,#fff)"></div><div class="body"><small>雪況</small><h3>什麼是粉雪？日本雪季月份與雪質</h3></div></a>
+      <a class="card article" href="https://sukiontheway.com/learning-ski-or-snowboard/" target="_blank" rel="noopener">
+        <img class="pic" src="assets/img/ski-or-sb.jpg" alt="">
+        <div class="body"><span class="tag">滑雪新手指南</span><h3>選擇雙板還是單板？</h3><p>第一次滑雪不知道要先學 SB 還是 SKI？分析兩者差異與親身滑行感受。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/滑雪新手指南-為什麼需要請滑雪教練/" target="_blank" rel="noopener">
+        <img class="pic" src="assets/img/why-coach.jpg" alt="">
+        <div class="body"><span class="tag">滑雪新手指南</span><h3>為什麼需要請滑雪教練？</h3><p>YouTube 線上資源越來越多，還有必要請教練上課嗎？</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/【滑雪新手指南】新手滑雪場建議/" target="_blank" rel="noopener">
+        <img class="pic" src="assets/img/beginner-resort.jpg" alt="">
+        <div class="body"><span class="tag">滑雪新手指南</span><h3>新手滑雪場建議</h3><p>剛開始學滑雪，該選什麼樣的雪場？新手友善雪場這樣挑。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/白馬滑雪/" target="_blank" rel="noopener">
+        <img class="pic" src="assets/img/hakuba-guide.jpg" alt="">
+        <div class="body"><span class="tag">白馬攻略</span><h3>白馬滑雪資訊彙整</h3><p>白馬雪場多、民宿多、接駁車複雜？一步一步選擇適合自己的雪場和飯店。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/白馬滑雪接駁巴士/" target="_blank" rel="noopener">
+        <img class="pic" src="assets/img/shuttle.jpg" alt="">
+        <div class="body"><span class="tag">白馬交通</span><h3>2026-2027 白馬滑雪接駁巴士路線與搭乘指南</h3><p>白馬滑雪接駁巴士路線地圖與時刻表整理。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/【白馬春滑】-春季滑雪好處多多/" target="_blank" rel="noopener">
+        <img class="pic" src="assets/img/spring.jpg" alt="">
+        <div class="body"><span class="tag">春季滑雪</span><h3>白馬春滑：春季滑雪好處多多</h3><p>3 月雪場變空，其實八方尾根、五龍、栂池可以滑到 5 月初！</p></div></a>
     </div>
   </section>
 
+  <!-- 滑雪場介紹 -->
+  <section class="block" id="resorts">
+    <div class="sec-head">
+      <div><h2>滑雪場介紹</h2><p>Hakuba Valley 由多個雪場組成，依程度選擇最適合的雪場。</p></div>
+      <a class="btn-outline" href="https://sukiontheway.com/hakuba-ski-resort/" target="_blank" rel="noopener">白馬雪場選擇指南 ›</a>
+    </div>
+    <div class="resorts">
+      <a class="resort" href="https://sukiontheway.com/白馬乘鞍溫泉滑雪場/" target="_blank" rel="noopener" style="background-image:url(assets/img/norikura.jpg)">
+        <span class="badge">主要上課雪場</span>
+        <h3>白馬乘鞍溫泉</h3><p>白馬人的後花園，夾在栂池與 Cortina 之間，人少、適合安心上課。</p></a>
+      <a class="resort" href="https://sukiontheway.com/白馬岩岳滑雪場/" target="_blank" rel="noopener" style="background-image:url(assets/img/iwatake.jpg)">
+        <h3>白馬岩岳</h3><p>白馬最美滑雪場（沒有之一），正面眺望白馬三山，冬夏都超人氣。</p></a>
+      <a class="resort" href="https://sukiontheway.com/happo-powder/" target="_blank" rel="noopener" style="background-image:url(assets/img/happo.jpg)">
+        <h3>八方尾根</h3><p>長野冬奧比賽場地，白馬規模最大，下雪就是開闊的鬆雪滑道。</p>
+        <div class="stars"><span>適合中高級</span></div></a>
+      <a class="resort" href="https://sukiontheway.com/hakuba-ski-resort/" target="_blank" rel="noopener" style="background-image:url(assets/img/spring.jpg)">
+        <h3>白馬五龍＆47</h3><p>五龍雪道豐富、設施完善、有夜滑；47 有白馬最有名的地形公園。</p>
+        <div class="stars"><span>五龍 新手推薦 ★★★★★</span></div></a>
+    </div>
+  </section>
 
+  <!-- 課程介紹 -->
+  <section class="block" id="intro">
+    <div class="sec-head"><div><h2>課程介紹</h2><p>依程度循序漸進。滑雪就是不斷 Try and Error，我們陪你一起練。</p></div></div>
+    <div class="steps">
+      <div><span>STEP 1</span><h3>入門・第一次滑雪</h3><p>滑雪器材基本知識、陪同租借雪具、穿脫雪板與平地移動、上下纜車技巧。</p></div>
+      <div><span>STEP 2</span><h3>初級・學會控制</h3><p>SKI：A 字煞車、轉彎<br>SB：橫滑、落葉飄<br>進度快者邁向 S turn。</p></div>
+      <div><span>STEP 3</span><h3>中級・進階技巧</h3><p>連續轉彎、速度控制、修正滑行姿勢，可往 Carving 或 Mogul 饅頭發展。</p></div>
+      <div><span>STEP 4</span><h3>Freeski・挑戰地形</h3><p>Powder 鬆雪、Tree run 樹林、Switch 背滑、Kicker 跳台、Box/Rail 與平轉 180／360。</p></div>
+    </div>
 
-  <!-- Coaches -->
+    <div class="flow-title">報名流程</div>
+    <div class="flow">
+      <div><b>1. 聯絡我們</b>透過 LINE／IG 告知人數、時間、地點與學習項目</div>
+      <div><b>2. 填寫預約表單</b>填寫學員資料與程度</div>
+      <div><b>3. 確認場地與時間</b>教練安排上課雪場與時段</div>
+      <div><b>4. 支付 50% 訂金</b>台灣／日本銀行轉帳或信用卡（+2% 手續費）</div>
+      <div><b>5. 雪場見！</b>上課前於日本支付課程尾款</div>
+    </div>
+  </section>
+
+  <!-- 教練介紹 -->
   <section class="block" id="coaches">
     <div class="sec-head">
-      <div><h2>教練介紹</h2><p>熱愛雪地、耐心細心的中文教練。</p></div>
-      <a class="btn-outline" href="#">認識所有教練 ›</a>
+      <div><h2>教練介紹</h2><p>長野玩家・旅行麵包 白馬滑雪教學團隊，全員持國際滑雪指導員證照。</p></div>
+      <a class="btn-outline" href="https://sukiontheway.com/about-me/" target="_blank" rel="noopener">關於 Simon ›</a>
     </div>
     <div class="coaches">
-      <div class="coach"><div class="avatar" style="background:#1f6fa8">A</div><b>教練 A</b><small>單板・教學 8 年</small><span class="chip">JSBA</span><span class="chip">兒童</span></div>
-      <div class="coach"><div class="avatar" style="background:#0f3b5f">B</div><b>教練 B</b><small>雙板・教學 6 年</small><span class="chip">SAJ</span><span class="chip">進階</span></div>
-      <div class="coach"><div class="avatar" style="background:#4f8fc2">C</div><b>教練 C</b><small>單板・教學 5 年</small><span class="chip">CASI</span><span class="chip">粉雪</span></div>
-      <div class="coach"><div class="avatar" style="background:#f2a33a">D</div><b>教練 D</b><small>雙板・教學 4 年</small><span class="chip">SAJ</span><span class="chip">初學</span></div>
+      <div class="card coach"><img class="avatar" src="assets/img/simon.jpg" alt="Simon 教練"><h3>Simon 教練</h3><small>SKI / SB・現居白馬</small><span class="chip">NZSIA Ski Lv2</span><span class="chip">SBINZ Lv1</span><span class="chip">信州登山案內人</span>
+        <p>Freeski 愛好者，衝樹林、鬆雪、跳台公園樣樣來。從小接觸各式運動，很明白初學者會遇到的問題，課程中引導學員在安全中多嘗試。</p></div>
+      <div class="card coach"><div class="avatar" style="background:#1f6fa8">甘</div><h3>阿甘教練</h3><small>SKI / SB</small><span class="chip">CSIA Lv2</span><span class="chip">CASI Lv1</span>
+        <p>曾遠赴歐洲滑雪，在白馬、二世谷、Tomamu 等地教學經驗豐富。夏季擔任 SUP 及馬術老師。</p></div>
+      <div class="card coach"><div class="avatar" style="background:#0f3b5f">強</div><h3>小強教練</h3><small>SKI / SB</small><span class="chip">CSIA Lv1</span><span class="chip">CASI Lv1</span>
+        <p>2012 年在美國接觸滑雪，曾在白馬、手稻、留壽都教學。夏季為登山嚮導與社區大學講師，重視安全與體驗。</p></div>
+      <div class="card coach"><div class="avatar" style="background:#f2a33a">E</div><h3>Evan 教練</h3><small>SB</small><span class="chip">CASI Lv1</span>
+        <p>第一次嘗試單板就愛上這項運動。自己也是跌跌撞撞學過來，致力讓學員用適合自己的方式安心挑戰滑雪。</p></div>
     </div>
   </section>
 
-  <!-- FAQ -->
+  <!-- 常見問題 -->
   <section class="block" id="faq">
-    <div class="sec-head"><div><h2>常見問題</h2><p>還有其他問題？歡迎透過 LINE 詢問我們。</p></div></div>
+    <div class="sec-head"><div><h2>常見問題</h2><p>還有其他問題？歡迎透過官方 LINE @travelandbread 詢問。</p></div></div>
     <div class="faq">
-      <details open><summary>完全沒滑過雪也可以上課嗎？</summary><p>可以！入門課程從穿裝備開始教，大部分學員半天內就能在緩坡上滑行。</p></details>
-      <details><summary>小朋友幾歲可以上課？</summary><p>兒童班建議 4 歲以上，教練會依孩子的體力與專注度調整節奏。</p></details>
-      <details><summary>需要自備裝備嗎？</summary><p>不需要，雪場均可租借雪板、雪鞋與雪衣，我們也可協助預約。</p></details>
-      <details><summary>天候不佳或想取消怎麼辦？</summary><p>因天候停課將全額退款或改期；個人取消依課前天數收取手續費。</p></details>
-      <details><summary>上課有包含保險嗎？</summary><p>建議出發前自行投保含滑雪活動的旅遊平安險，詳情請洽詢。</p></details>
+      <details open><summary>完全沒滑過雪也可以上課嗎？</summary><p>可以！入門課程從滑雪器材知識、陪同租借雪具開始，教你上下纜車與基本煞車轉彎。第一次滑雪推薦「白馬揪團・4 人行」。</p></details>
+      <details><summary>要學單板（SB）還是雙板（SKI）？</summary><p>兩種都能教，各有優缺點。可以先看部落格文章〈選擇雙板還是單板？〉，或直接在 LINE 跟教練討論。</p></details>
+      <details><summary>在哪裡上課？什麼時候可以上課？</summary><p>以白馬地區為主（私人課程以白馬乘鞍為主），白馬以外地區也可配合安排。開課期間約 12 月初～4 月底、5 月初。</p></details>
+      <details><summary>課程費用包含哪些？</summary><p>私人課程與 Freeski 課程費用為教學費用，不包含當天雪票、雪具租借與保險。揪團方案含住宿、包車、雪具與課程，不含雪票、雪衣褲、午餐與保險。</p></details>
+      <details><summary>需要自備裝備嗎？</summary><p>雪板、雪鞋、雪杖、雪衣褲、安全帽都可在雪場租借；風鏡、手套、雪襪、圍脖、保暖內層需自行準備。詳見〈滑雪前／滑雪裝備須知〉。</p></details>
+      <details><summary>如何付款？可以取消嗎？</summary><p>報名後支付 50% 訂金，可用台灣／日本銀行轉帳或信用卡（酌收 2% 手續費），尾款於日本上課前支付。取消費用依課程而定，例如揪團方案：21 天前全額退訂金、10–20 天前收 50%、0–9 天收 100%。</p></details>
+      <details><summary>需要買保險嗎？</summary><p>滑雪伴隨運動傷害風險，強烈建議出發前投保含滑雪活動的旅遊平安險。</p></details>
     </div>
   </section>
-
 
   <div class="cta">
-    <div><h2>今年冬天，一起走在滑雪路上</h2><p>名額有限，旺季（12 月底～2 月）建議提早預約。</p></div>
-    <a href="#">立即預約課程</a>
+    <div><h2>今年冬天，一起走在滑雪的路上</h2><p>旺季名額有限，建議提早預約。告訴我們人數、日期與想學的項目吧！</p></div>
+    <div class="btns">
+      <a class="line" href="https://line.me/R/ti/p/@travelandbread" target="_blank" rel="noopener">LINE @travelandbread</a>
+      <a href="https://sukiontheway.com/contact-me/" target="_blank" rel="noopener">聯絡表單</a>
+    </div>
   </div>
 </main>
 
 <footer>
   <div class="wrap">
-    <div><b style="color:#fff">Ski On The Way｜已走在滑雪路上</b><br>日本中文滑雪學校</div>
-    <div>LINE：@xxxxx　｜　Instagram：@xxxxx　｜　Email：info@example.com</div>
-    <div>© 2026 Ski On The Way</div>
+    <div><b>走在滑雪的路上｜長野玩家・旅行麵包</b>住在長野的台灣人，帶你認識長野的雪與山。<br>冬天滑雪，春夏秋走進山裡。</div>
+    <div><b>聯絡我們</b>官方 LINE：@travelandbread<br>WhatsApp：+81-80-2391-7229<br>Facebook：長野玩家-旅行麵包</div>
+    <div><b>更多內容</b><a href="https://sukiontheway.com/" target="_blank" rel="noopener">部落格 sukiontheway.com</a><br><a href="https://sukiontheway.com/summer-service/" target="_blank" rel="noopener">白馬登山／健行</a><br><a href="https://sukiontheway.com/service/pension-violette/" target="_blank" rel="noopener">白馬五龍民宿 Pension Violette</a></div>
   </div>
+  <div class="copy">© 2026 走在滑雪的路上 Ski On The Way</div>
 </footer>
 
 </body>
