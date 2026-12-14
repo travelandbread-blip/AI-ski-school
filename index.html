@@ -155,6 +155,16 @@
   .timeline div::before{content:"";position:absolute;left:-8px;top:14px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--blue)}
   .timeline b{color:var(--navy);margin-right:10px}
 
+
+  .detail{margin-top:18px;background:var(--white);border:1.5px solid var(--blue);border-radius:12px}
+  .detail summary{cursor:pointer;padding:16px 22px;font-weight:700;font-size:18px;color:var(--navy)}
+  .detail-body{padding:0 22px 22px}
+  .detail .lead{color:var(--muted);margin-bottom:12px}
+  .dl{display:grid;grid-template-columns:8em minmax(0,1fr);gap:10px 18px;font-size:15px;border-top:1px solid var(--line);padding-top:14px}
+  .dl dt{color:var(--navy);font-weight:700}
+  .btn-line.big{display:inline-block;margin-top:18px;padding:12px 24px;font-size:15px}
+  @media(max-width:640px){.dl{grid-template-columns:1fr;gap:2px}.dl dd{margin-bottom:10px}}
+
   /* CTA + footer */
   .cta{margin-top:72px;background:linear-gradient(120deg,var(--navy),var(--blue));color:var(--white);border-radius:16px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:20px}
   .cta h2{font-size:28px}
@@ -248,7 +258,7 @@
   <section class="block" id="courses">
     <div class="sec-head">
       <div><h2>滑雪課程</h2><p>配合你的時間與程度，一對一到一對四的中文私人課程，從第一次滑雪到進階都能學。</p></div>
-      <a class="btn-outline" href="https://sukiontheway.com/service/ski-snowboard-private-lesson/" target="_blank" rel="noopener">完整課程資訊 ›</a>
+      <a class="btn-outline js-detail" href="#course-detail">完整課程資訊 ›</a>
     </div>
     <div class="courses single">
       <article class="card course">
@@ -263,10 +273,31 @@
             <dt>師生比</dt><dd>最多 1：4，含接送服務</dd>
           </dl>
           <div class="price">¥45,000 起 <small>半天／全天 ¥70,000</small></div>
-          <a class="more" href="https://sukiontheway.com/service/ski-snowboard-private-lesson/" target="_blank" rel="noopener">查看課程內容 ›</a>
+          <a class="more js-detail" href="#course-detail">查看課程內容 ›</a>
         </div>
       </article>
     </div>
+
+    <details class="detail" id="course-detail">
+      <summary>私人課程 完整資訊</summary>
+      <div class="detail-body">
+        <p class="lead">基礎－進階課程，想要最有效率學習新事物，那私人課程就符合您的需求！</p>
+        <dl class="dl">
+          <dt>課程內容</dt><dd>SKI 雙板／SB 單板，基礎－進階課程</dd>
+          <dt>課程地點</dt><dd>白馬乘鞍為主，白馬以外地區也可配合安排</dd>
+          <dt>課程時間</dt><dd>白天：半天 2.5hr 9:30–12:00／13:00–15:30；全天 6hr 9:30–15:30（含中間休息 1hr）<br>夜場：2.5hr 18:00–20:30</dd>
+          <dt>課程費用</dt><dd>半天 2.5hr ¥45,000／全天 6hr ¥70,000／夜場 2.5hr ¥35,000<br>3 位以上每位增加 ¥5,000（全天：1–2 人 ¥70,000、3 人 ¥75,000、4 人 ¥80,000）</dd>
+          <dt>費用包含</dt><dd>教學課程費用</dd>
+          <dt>費用不包含</dt><dd>當天雪票、雪具租借、保險</dd>
+          <dt>教練學員比</dt><dd>小班制教學，最多一對四，確保每位學生都能得到完善照顧</dd>
+          <dt>接送服務</dt><dd>全天課程提供來回接送；半天課程提供單程接送（上午課程僅去程、下午課程僅回程）</dd>
+          <dt>報名流程</dt><dd>1. 透過 LINE／IG 聯絡希望上課人數、時間、地點及學習項目<br>2. 填寫預約表單<br>3. 確認上課場地與時間<br>4. 支付上課費用 50% 訂金<br>5. 雪場見囉，日本上課前支付課程尾款</dd>
+          <dt>訂金付款方式</dt><dd>台灣銀行轉帳（依當日台灣銀行現金賣出匯率計算）／日本銀行轉帳／信用卡（酌收 2% 手續費）</dd>
+          <dt>聯絡方式</dt><dd>官方 LINE：@travelandbread</dd>
+        </dl>
+        <a class="btn-line big" href="https://line.me/R/ti/p/@travelandbread" target="_blank" rel="noopener">LINE 預約私人課程</a>
+      </div>
+    </details>
 
     <h3 class="sub">私人課程費用</h3>
     <div class="scroll"><table class="price-table">
@@ -471,5 +502,13 @@
   <div class="copy">© 2026 走在滑雪的路上 Ski On The Way</div>
 </footer>
 
+<script>
+{
+  const d=document.getElementById('course-detail');
+  const open=()=>{if(location.hash==='#course-detail'){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})}};
+  for(const a of document.querySelectorAll('.js-detail'))a.addEventListener('click',e=>{e.preventDefault();d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});try{history.replaceState(null,'','#course-detail')}catch(_){}});
+  addEventListener('hashchange',open);open();
+}
+</script>
 </body>
 </html>
