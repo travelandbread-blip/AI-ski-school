@@ -116,12 +116,14 @@
   .article p{color:var(--muted);font-size:13px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 
   /* Coaches */
-  .coaches{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .coaches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .coach{padding:22px;text-align:center}
-  .avatar{width:96px;height:96px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:32px;color:var(--white);font-weight:700;object-fit:cover}
+  .avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:32px;color:var(--white);font-weight:700;object-fit:cover}
   .coach h3{font-size:18px}
   .coach small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
-  .coach p{color:var(--muted);font-size:13px;text-align:left;margin-top:10px}
+  .coach p{color:var(--muted);font-size:14px;text-align:left;margin-top:10px}
+  .certs{list-style:none;margin:10px 0 4px;display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+  .certs li{background:var(--ice);color:var(--navy);font-size:12px;font-weight:600;padding:3px 10px;border-radius:20px}
   .chip{display:inline-block;background:var(--ice);color:var(--navy);font-size:12px;padding:2px 10px;border-radius:20px;margin:6px 2px 0}
 
   /* FAQ */
@@ -276,7 +278,7 @@
 <main class="wrap">
   <div class="quick">
     <a class="qcard" href="#courses"><svg viewBox="0 0 48 48"><circle cx="28" cy="8" r="4"/><path d="M26 14 L18 26 L28 30 L24 40"/><path d="M18 26 L12 34"/><path d="M8 42 L40 34"/></svg><h3>滑雪課程</h3><small>SKI / SB 私人課程</small></a>
-    <a class="qcard" href="#coaches"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42 C10 30 38 30 38 42"/></svg><h3>教練介紹</h3><small>4 位證照教練</small></a>
+    <a class="qcard" href="#coaches"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42 C10 30 38 30 38 42"/></svg><h3>教練介紹</h3><small>6 位證照教練</small></a>
     <a class="qcard" href="#intro"><svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M17 16 H31 M17 24 H31 M17 32 H25"/></svg><h3>課程介紹</h3><small>程度・內容・流程</small></a>
     <a class="qcard" href="#faq"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M19 19 a5 5 0 1 1 7 5 c-2 1 -2 2 -2 4"/><circle cx="24" cy="34" r="1" fill="#0f3b5f"/></svg><h3>常見問題</h3><small>付款・接送・裝備</small></a>
     <a class="qcard" href="#safety"><svg viewBox="0 0 48 48"><path d="M24 5 L40 11 V23 C40 33 33 40 24 43 C15 40 8 33 8 23 V11Z"/><path d="M17 24 l5 5 l9 -10"/></svg><h3>滑雪安全</h3><small>護具・保險・防傷</small></a>
@@ -341,31 +343,45 @@
   <!-- 教練介紹 -->
   <section class="block" id="coaches">
     <div class="sec-head">
-      <div><h2>教練介紹</h2><p>長野玩家・旅行麵包 白馬滑雪教學團隊，全員持國際滑雪指導員證照。</p></div>
-      <a class="btn-outline" href="https://sukiontheway.com/about-me/" target="_blank" rel="noopener">關於 Simon ›</a>
+      <div><h2>教練介紹</h2><p>旅行麵包的白馬在駐教練團隊，全員持國際滑雪指導員證照。</p></div>
     </div>
     <div class="coaches">
-      <div class="card coach"><img class="avatar" src="assets/img/simon.jpg" alt="Simon 教練"><h3>Simon 教練</h3><small>SKI / SB・現居白馬</small><span class="chip">NZSIA Ski Lv2</span><span class="chip">SBINZ Lv1</span>
-        <p>Freeski 愛好者，衝樹林、鬆雪、跳台公園樣樣來。從小接觸各式運動，很明白初學者會遇到的問題，課程中引導學員在安全中多嘗試。</p></div>
-      <div class="card coach"><div class="avatar" style="background:#1f6fa8">甘</div><h3>阿甘教練</h3><small>SKI / SB</small><span class="chip">CSIA Lv2</span><span class="chip">CASI Lv1</span>
-        <p>曾遠赴歐洲滑雪，在白馬、二世谷、Tomamu 等地教學經驗豐富。夏季擔任 SUP 及馬術老師。</p></div>
-      <div class="card coach"><div class="avatar" style="background:#0f3b5f">強</div><h3>小強教練</h3><small>SKI / SB</small><span class="chip">CSIA Lv1</span><span class="chip">CASI Lv1</span>
-        <p>2012 年在美國接觸滑雪，曾在白馬、手稻、留壽都教學。夏季為社區大學講師，重視安全與體驗。</p></div>
-      <div class="card coach"><div class="avatar" style="background:#f2a33a">E</div><h3>Evan 教練</h3><small>SB</small><span class="chip">CASI Lv1</span>
-        <p>第一次嘗試單板就愛上這項運動。自己也是跌跌撞撞學過來，致力讓學員用適合自己的方式安心挑戰滑雪。</p></div>
-    </div>
-
-    <h3 class="sub">Simon 的滑雪經歷</h3>
-    <div class="timeline">
-      <div><b>201x</b>第一次參加滑雪團，在苗場學 SB</div>
-      <div><b>2015</b>交換學生到北海道，在富良野看到 Skier 完美 Backflip，轉換跑道學 Ski／Freeski</div>
-      <div><b>2015–2018</b>大學期間在旅行社帶滑雪團近 3 個雪季</div>
-      <div><b>2019</b>畢業後到東京工作</div>
-      <div><b>2019–2020</b>取得加拿大雙板教練 CSIA Lv1</div>
-      <div><b>2020–</b>來到白馬，在雪場擔任業務與 Rental 工作；開始 Backcountry 滑雪</div>
-      <div><b>2021–2022</b>挑戰 Backflip 成功</div>
-      <div><b>2022–2023</b>取得紐西蘭雙板 NZSIA Lv2、單板 SBINZ Lv1、Children Teach Lv1、Freeski Lv1</div>
-      <div><b>現在</b>累計滑行約 300 天，目標參加 Freeride 比賽</div>
+      <article class="card coach">
+        <img class="avatar" src="assets/img/coach-simon.jpg" alt="Simon 教練">
+        <h3>Simon</h3><small>SKI / SB</small>
+        <ul class="certs"><li>紐西蘭雙板指導教練 NZSIA Lv2</li><li>紐西蘭單板指導教練 SBINZ Lv1</li><li>紐西蘭雙板 Children Teach Lv1</li><li>紐西蘭雙板 Free Ski Lv1</li></ul>
+        <p>從小接觸各式運動，很明白初學者第一次滑雪時會遇到各式問題與障礙，課程中將協助引導學員能夠在安全中學習，並且多多嘗試各式動作。可能會跌倒、可能會失敗，但滑雪就是不斷 Try and Error，讓我們一起學好滑雪吧！</p>
+      </article>
+      <article class="card coach">
+        <img class="avatar" src="assets/img/coach-agan.jpg" alt="阿肝 教練">
+        <h3>阿肝</h3><small>SKI / SB</small>
+        <ul class="certs"><li>加拿大雙板指導教練 CSIA Lv2</li><li>加拿大單板指導教練 CASI Lv1</li><li>美東雙板指導員 PSIA Lv1</li></ul>
+        <p>我接觸滑雪運動相當久，也遠渡歐洲滑雪。冬季教滑雪，夏季則是 SUP／馬術老師，並在新竹小叮噹教滑雪。在日本教滑雪經歷也相當豐富，曾在白馬、二世谷、Tomamu 等多地教學。</p><p>滑雪是大朋友小朋友皆能同樂的運動，有專業教練指導下，相信大家都能感受滑雪樂趣，歡迎大家來白馬找我學滑雪。</p>
+      </article>
+      <article class="card coach">
+        <img class="avatar" src="assets/img/coach-xiaoqiang.jpg" alt="小強 教練">
+        <h3>小強</h3><small>SKI / SB</small>
+        <ul class="certs"><li>加拿大雙板指導員 CSIA Lv1</li><li>加拿大單板指導員 CASI Lv1</li></ul>
+        <p>自 2012 年在美國初次接觸滑雪以來，這項運動深深吸引了我，並開啟了我對雪地世界的熱愛與探索。每年冬季，我於日本擔任滑雪教練，持續分享戶外運動的熱情與經驗。</p><p>我曾在日本的白馬、手稻、留壽都等滑雪勝地教學，擁有豐富的實地指導經驗。課程中我重視安全與體驗，鼓勵學員勇於嘗試、從中學習，期望每一位學生都能在穩健的基礎上，享受滑雪所帶來的樂趣與成就感。</p>
+      </article>
+      <article class="card coach">
+        <img class="avatar" src="assets/img/coach-juju.jpg" alt="Juju 教練">
+        <h3>Juju</h3><small>SB</small>
+        <ul class="certs"><li>紐西蘭單板指導教練 SBINZ Lv1</li></ul>
+        <p>第一次接觸滑雪，是 10 年前在北海道工作時。說實話，我是運動神經不太行又膽子小的那種人，新手階段只有一個字：「慘」，每個小小的進步，都是用無數次跌倒和練習換來的。但也因克服並突破自己，我愛上了滑雪。親身經歷過初學者的各種卡關與挫折，我特別能理解新手在入門階段可能會遇到的困難，也知道該怎麼陪你一起克服。</p><p>我教學的風格是：溫柔、有耐心、但也會要求。我不會照本宣科，而是依照每位學員的狀況調整步調，幫助你安全、有效率地進步。如果你擔心教練會很兇，請放心～我應該是你遇過最溫柔又最愛笑的教練了（但該練的還是要練喔 笑）！歡迎來找我一起滑雪，一起突破自我吧！</p>
+      </article>
+      <article class="card coach">
+        <img class="avatar" src="assets/img/coach-xiaohei.jpg" alt="小黑 教練">
+        <h3>小黑</h3><small>SKI / SB</small>
+        <ul class="certs"><li>加拿大雙板指導員 CSIA Lv1</li><li>加拿大單板指導員 CASI Lv1</li></ul>
+        <p>我是小黑！就像我的名字一樣，從小皮膚就沒白過。一開始單純覺得滑雪很帥，沒想到嘗試第二次後，就深深愛上在雪場上自由控制方向與速度的快感。為了帶給學生更豐富的知識與精確的動作指導，目前我也持續不斷地自我訓練與精進。</p><p>我熱愛各種戶外運動，過去擁有豐富的幼兒體能教學經驗，因此很懂得用小朋友喜歡的模式來吸引他們的注意力，讓孩子們在充滿樂趣的氛圍中學會滑雪。我特別喜歡帶領小朋友與滑雪新手踏出第一步，滑雪一點都不遙遠，它是個充滿歡樂且平易近人的運動！</p><p>教學足跡：越後湯澤、北海道二世谷、山形藏王、青森。</p>
+      </article>
+      <article class="card coach">
+        <img class="avatar" src="assets/img/coach-evan.jpg" alt="Evan 教練">
+        <h3>Evan</h3><small>SB</small>
+        <ul class="certs"><li>加拿大單板指導員 CASI Lv1</li></ul>
+        <p>從第一次嘗試單板滑雪後就徹底愛上這項運動，希望能讓身邊朋友可以在安全的環境下學習滑雪、愛上滑雪而去考取滑雪指導員資格。</p><p>接觸滑雪多年，一路走來在學習的路上，也是跌跌撞撞經歷不少挫折。所以致力於讓學員能在安心安全的狀態下，用適合自己的方式挑戰滑雪，並從此愛上滑雪！</p>
+      </article>
     </div>
   </section>
 
