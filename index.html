@@ -93,7 +93,7 @@
   /* Resorts */
   .resorts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
   .resort{position:relative;border-radius:12px;overflow:hidden;color:#fff;min-height:250px;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;background-size:cover;background-position:center}
-  .resort::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,35,58,.9),rgba(10,35,58,.05) 70%)}
+  .resort::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,35,58,.96) 0%,rgba(10,35,58,.88) 40%,rgba(10,35,58,.15) 85%)}
   .resort>*{position:relative}
   .resort h3{font-size:20px}
   .resort p{font-size:13px;opacity:.92}
@@ -134,7 +134,7 @@
 
 
   .sub{font-size:19px;margin:30px 0 12px}
-  .ph{display:grid;place-items:center;background:linear-gradient(150deg,#1f6fa8,#cfe5f5);color:#fff;font-weight:800;font-size:22px;padding:12px;text-align:center}
+  .ph{display:grid;place-items:center;background:linear-gradient(150deg,#1f6fa8,#9cc7e8);color:#fff;font-weight:800;font-size:20px;line-height:1.4;padding:20px 24px;text-align:center}
   .about-hakuba{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:16px;font-size:15px}
   .mini{color:var(--muted);font-size:14px;margin-top:6px}
   .scroll{overflow-x:auto}
@@ -180,9 +180,9 @@
   .menu-panel .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding-top:16px;padding-bottom:18px}
   .menu-panel a{padding:12px 16px;border-radius:10px;background:var(--ice);color:var(--navy);font-weight:700}
   .menu-panel a:hover{background:var(--navy);color:#fff}
-  @media(max-width:640px){.menu-panel .wrap{grid-template-columns:1fr 1fr}.brand svg{display:none}}
+  @media(max-width:640px){.menu-panel .wrap{grid-template-columns:1fr 1fr}.brand svg{display:none}.brand-sub{display:none}.brand-name{font-size:18px;white-space:nowrap}.nav{gap:10px}.btn-line{padding:8px 10px;font-size:13px}}
 
-  @media(max-width:640px){
+  @media(max-width:900px){
     .price-table{min-width:0}
     .price-table thead{display:none}
     .price-table tr,.price-table td{display:block}
@@ -492,7 +492,7 @@
     <div class="resorts">
       <a class="resort" href="https://sukiontheway.com/白馬乘鞍溫泉滑雪場/" target="_blank" rel="noopener" style="background-image:url(assets/img/norikura.jpg)"><span class="badge">主要上課雪場</span><h3>白馬乘鞍溫泉</h3><p>白馬人的後花園，人少不用排纜車；與 Cortina 相連共用雪票，少數 SKI IN/OUT 雪場。</p><div class="stars"><span>新手 ★★★★★</span><span>鬆雪 ★★★★★</span><span>初學－進階</span></div></a>
       <a class="resort" href="https://sukiontheway.com/hakuba-ski-resort/" target="_blank" rel="noopener" style="background:linear-gradient(150deg,#5d93c2,#d8ebf8)"><h3>栂池高原</h3><p>新手的天下，山腳下全是綠線、新手區廣大；中段以上雪道長又寬，樹林 DBD 可鑽樹。</p><div class="stars"><span>新手 ★★★★★</span><span>鬆雪 ★★★★</span><span>初學－進階</span></div></a>
-      <a class="resort" href="https://sukiontheway.com/hakuba-ski-resort/" target="_blank" rel="noopener" style="background-image:url(assets/img/spring.jpg)"><h3>白馬五龍</h3><p>白馬最熱門，Escal Plaza 是白馬唯一 SKI CENTER，設施完善、有夜滑，假日較擁擠。</p><div class="stars"><span>新手 ★★★★★</span><span>鬆雪 ★★½</span><span>新手－進階</span></div></a>
+      <a class="resort" href="https://sukiontheway.com/hakuba-ski-resort/" target="_blank" rel="noopener" style="background:linear-gradient(150deg,#3f7fb5,#cfe5f5)"><h3>白馬五龍</h3><p>白馬最熱門，Escal Plaza 是白馬唯一 SKI CENTER，設施完善、有夜滑，假日較擁擠。</p><div class="stars"><span>新手 ★★★★★</span><span>鬆雪 ★★½</span><span>新手－進階</span></div></a>
       <a class="resort" href="https://sukiontheway.com/hakuba-ski-resort/" target="_blank" rel="noopener" style="background:linear-gradient(150deg,#2d5f8c,#a9cde8)"><h3>白馬 47</h3><p>與五龍同一座山、共用雪票，雪道較窄較陡，有白馬最有名的地形公園，可滑到 5 月初。</p><div class="stars"><span>新手 ★★</span><span>鬆雪 ★★★½</span><span>初級－進階</span></div></a>
       <a class="resort" href="https://sukiontheway.com/happo-powder/" target="_blank" rel="noopener" style="background-image:url(assets/img/happo.jpg)"><h3>八方尾根</h3><p>長野冬奧比賽場地，白馬規模第一，以中級以上滑道為主；大片無樹鬆雪區適合鬆雪新手。</p><div class="stars"><span>新手 ★★★</span><span>鬆雪 ★★★★★</span><span>新手－進階</span></div></a>
       <a class="resort" href="https://sukiontheway.com/白馬岩岳滑雪場/" target="_blank" rel="noopener" style="background-image:url(assets/img/iwatake.jpg)"><h3>白馬岩岳</h3><p>白馬最美滑雪場，網美咖啡店多；沿途牆壁地形最適合 SBer，綠線偏陡建議學過再來。</p><div class="stars"><span>新手 ★★</span><span>風大時的首選</span><span>初級－進階</span></div></a>
@@ -513,22 +513,22 @@
       <a class="card article" href="https://sukiontheway.com/滑雪新手指南-為什麼需要請滑雪教練/" target="_blank" rel="noopener"><img class="pic" src="assets/img/why-coach.jpg" alt=""><div class="body"><span class="tag">新手指南</span><h3>為什麼需要請滑雪教練？</h3><p>YouTube 等線上資源越來越豐富，還有必要請滑雪教練來上課嗎？</p></div></a>
       <a class="card article" href="https://sukiontheway.com/【滑雪新手指南】新手滑雪場建議/" target="_blank" rel="noopener"><img class="pic" src="assets/img/beginner-resort.jpg" alt=""><div class="body"><span class="tag">新手指南</span><h3>新手滑雪場建議</h3><p>剛開始學滑雪，該選什麼樣的雪場？新手友善雪場這樣挑。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/ski-sb-injuried/" target="_blank" rel="noopener"><img class="pic" src="assets/img/injury.jpg" alt=""><div class="body"><span class="tag">新手指南</span><h3>滑雪是否很危險／容易受傷</h3><p>常聽見滑雪屬於極限運動，到底危不危險？一起看下去。</p></div></a>
-      <a class="card article" href="https://sukiontheway.com/lesson-prepare/" target="_blank" rel="noopener"><div class="pic ph">滑雪前／滑雪裝備</div><div class="body"><span class="tag">行前準備</span><h3>滑雪前／滑雪裝備須知</h3><p>雪場能租什麼、要自己準備什麼、雪具租借尺寸怎麼挑，一次整理。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/lesson-prepare/" target="_blank" rel="noopener"><div class="pic ph"><span>滑雪前／滑雪裝備須知</span></div><div class="body"><span class="tag">行前準備</span><h3>滑雪前／滑雪裝備須知</h3><p>雪場能租什麼、要自己準備什麼、雪具租借尺寸怎麼挑，一次整理。</p></div></a>
     </div>
     <h3 class="sub">白馬攻略・交通</h3>
     <div class="articles">
       <a class="card article" href="https://sukiontheway.com/白馬滑雪/" target="_blank" rel="noopener"><img class="pic" src="assets/img/hakuba-guide.jpg" alt=""><div class="body"><span class="tag">白馬攻略</span><h3>白馬滑雪資訊彙整</h3><p>雪場多、接駁車複雜？一步一步選擇適合自己的雪場。</p></div></a>
-      <a class="card article" href="https://sukiontheway.com/hakuba-ski-resort/" target="_blank" rel="noopener"><div class="pic ph">白馬滑雪場選擇指</div><div class="body"><span class="tag">白馬攻略</span><h3>白馬滑雪場選擇指南</h3><p>五龍、47、八方、岩岳、栂池、乘鞍、Cortina 各雪場特色與新手／鬆雪指數。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/hakuba-ski-resort/" target="_blank" rel="noopener"><div class="pic ph"><span>白馬滑雪場選擇指南</span></div><div class="body"><span class="tag">白馬攻略</span><h3>白馬滑雪場選擇指南</h3><p>五龍、47、八方、岩岳、栂池、乘鞍、Cortina 各雪場特色與新手／鬆雪指數。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/白馬滑雪接駁巴士/" target="_blank" rel="noopener"><img class="pic" src="assets/img/shuttle.jpg" alt=""><div class="body"><span class="tag">白馬交通</span><h3>2026-2027 白馬滑雪接駁巴士路線地圖與搭乘指南</h3><p>白馬滑雪接駁巴士路線與時刻表介紹。</p></div></a>
-      <a class="card article" href="https://sukiontheway.com/hakuba-tokyo-access/" target="_blank" rel="noopener"><div class="pic ph">東京－白馬滑雪自</div><div class="body"><span class="tag">白馬交通</span><h3>東京－白馬滑雪自助交通查詢方法</h3><p>從東京到白馬怎麼去？新幹線＋巴士的查詢方式整理。</p></div></a>
-      <a class="card article" href="https://sukiontheway.com/hakuba-3-reason/" target="_blank" rel="noopener"><div class="pic ph">推薦來白馬滑雪 </div><div class="body"><span class="tag">白馬攻略</span><h3>推薦來白馬滑雪 3 個原因</h3><p>二世谷、富良野、妙高、野澤…幾乎都滑過，為什麼還是推薦白馬？</p></div></a>
-      <a class="card article" href="https://sukiontheway.com/hakuba-onsen/" target="_blank" rel="noopener"><div class="pic ph">白馬溫泉攻略</div><div class="body"><span class="tag">白馬攻略</span><h3>白馬溫泉攻略</h3><p>滑完雪脫下硬邦邦的雪鞋，整理白馬主要日歸溫泉。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/hakuba-tokyo-access/" target="_blank" rel="noopener"><div class="pic ph"><span>東京－白馬滑雪自助交通查詢方法</span></div><div class="body"><span class="tag">白馬交通</span><h3>東京－白馬滑雪自助交通查詢方法</h3><p>從東京到白馬怎麼去？新幹線＋巴士的查詢方式整理。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/hakuba-3-reason/" target="_blank" rel="noopener"><div class="pic ph"><span>推薦來白馬滑雪 3 個原因</span></div><div class="body"><span class="tag">白馬攻略</span><h3>推薦來白馬滑雪 3 個原因</h3><p>二世谷、富良野、妙高、野澤…幾乎都滑過，為什麼還是推薦白馬？</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/hakuba-onsen/" target="_blank" rel="noopener"><div class="pic ph"><span>白馬溫泉攻略</span></div><div class="body"><span class="tag">白馬攻略</span><h3>白馬溫泉攻略</h3><p>滑完雪脫下硬邦邦的雪鞋，整理白馬主要日歸溫泉。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/白馬觀光/" target="_blank" rel="noopener"><img class="pic" src="assets/img/kanko.jpg" alt=""><div class="body"><span class="tag">白馬攻略</span><h3>白馬不滑雪好去處：觀光纜車／景點</h3><p>來白馬不打算滑雪？還有許多適合觀光與放鬆的好地方。</p></div></a>
     </div>
     <h3 class="sub">鬆雪・雪場攻略</h3>
     <div class="articles">
       <a class="card article" href="https://sukiontheway.com/happo-powder/" target="_blank" rel="noopener"><img class="pic" src="assets/img/happo.jpg" alt=""><div class="body"><span class="tag">鬆雪攻略</span><h3>八方尾根滑雪場－鬆雪 Powder 篇</h3><p>綠線泛紅、紅線泛黑？八方有非常 Open 的鬆雪滑道。</p></div></a>
-      <a class="card article" href="https://sukiontheway.com/tsugaike-part2-powder/" target="_blank" rel="noopener"><div class="pic ph">栂池高原滑雪場－</div><div class="body"><span class="tag">鬆雪攻略</span><h3>栂池高原滑雪場－鬆雪 Powder 篇 DBD</h3><p>栂池最好玩的鬆雪區 DBD 使用方法與滑道介紹。</p></div></a>
+      <a class="card article" href="https://sukiontheway.com/tsugaike-part2-powder/" target="_blank" rel="noopener"><div class="pic ph"><span>栂池高原滑雪場－鬆雪 Powder 篇 DBD</span></div><div class="body"><span class="tag">鬆雪攻略</span><h3>栂池高原滑雪場－鬆雪 Powder 篇 DBD</h3><p>栂池最好玩的鬆雪區 DBD 使用方法與滑道介紹。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/charmant_ski/" target="_blank" rel="noopener"><img class="pic" src="assets/img/charmant.jpg" alt=""><div class="body"><span class="tag">鬆雪攻略</span><h3>新潟・夏爾曼火打滑雪場 鬆雪攻略</h3><p>白馬妙高野澤滑膩了？不大但鬆雪滑到飽的雪場。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/japan-freeride-open/" target="_blank" rel="noopener"><img class="pic" src="assets/img/jfo.jpg" alt=""><div class="body"><span class="tag">滑雪比賽</span><h3>Japan Freeride Open</h3><p>日本版 FWT 介紹，Simon 也打算參加這個比賽。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/【白馬春滑】-春季滑雪好處多多/" target="_blank" rel="noopener"><img class="pic" src="assets/img/spring.jpg" alt=""><div class="body"><span class="tag">春季滑雪</span><h3>白馬春滑：春季滑雪好處多多</h3><p>進入 3 月雪場變空？八方、五龍、栂池其實滑得到 5 月初！</p></div></a>
