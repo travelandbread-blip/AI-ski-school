@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# AI / 生成式搜尋引擎爬蟲：允許讀取，方便在 AI 回答中被引用
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://ski-lesson.sukiontheway.com/sitemap.xml
