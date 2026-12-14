@@ -36,11 +36,11 @@
   .search button{background:var(--navy);color:var(--white);border:0;border-radius:8px;padding:0 28px;font:inherit;font-weight:700;cursor:pointer}
 
   /* Quick cards */
-  .quick{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin-top:36px}
+  .quick{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;margin-top:36px}
   .qcard{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:26px 12px;text-align:center;transition:.2s}
   .qcard:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(15,59,95,.1)}
   .qcard svg{width:46px;height:46px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .qcard h3{font-size:19px;margin-top:12px}
+  .qcard h3{font-size:18px;margin-top:12px}
   .qcard small{color:var(--muted);font-size:14px}
 
   /* Section */
@@ -76,6 +76,25 @@
   .coach small{display:block;color:var(--muted)}
   .chip{display:inline-block;background:var(--ice);color:var(--navy);font-size:12px;padding:2px 10px;border-radius:20px;margin:6px 2px 0}
 
+
+  .steps,.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .steps div{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:12px;padding:22px}
+  .steps span{color:var(--blue);font-weight:700;font-size:13px;letter-spacing:1px}
+  .steps h3{font-size:20px;margin:4px 0 6px}
+  .steps p,.info p{color:var(--muted);font-size:14px}
+  .info{background:var(--ice);border-radius:12px;padding:22px}
+  .info h3{font-size:17px;margin-bottom:6px}
+  .articles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .article{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .article .pic{height:140px}
+  .article .body{padding:14px 16px}
+  .article small{color:var(--blue);font-weight:700}
+  .article h3{font-size:16px}
+  .faq{display:grid;gap:10px}
+  .faq details{background:var(--white);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+  .faq summary{font-weight:700;cursor:pointer}
+  .faq p{color:var(--muted);margin-top:8px}
+
   /* CTA + footer */
   .cta{margin-top:64px;background:linear-gradient(120deg,var(--navy),var(--blue));color:var(--white);border-radius:16px;padding:40px;display:flex;justify-content:space-between;align-items:center;gap:20px}
   .cta h2{font-size:28px}
@@ -85,14 +104,14 @@
 
   @media (max-width:1000px){
     nav ul{display:none}
-    .quick{grid-template-columns:repeat(3,1fr)}
     .courses{grid-template-columns:repeat(2,1fr)}
-    .resorts,.why,.coaches{grid-template-columns:repeat(2,1fr)}
+    .resorts,.why,.coaches,.steps,.grid4,.articles{grid-template-columns:repeat(2,1fr)}
+    .quick{grid-template-columns:repeat(4,1fr)}
     .hero h1{font-size:38px}
   }
   @media (max-width:600px){
     .quick{grid-template-columns:repeat(2,1fr)}
-    .courses,.resorts,.why,.coaches{grid-template-columns:1fr}
+    .courses,.resorts,.why,.coaches,.steps,.grid4,.articles{grid-template-columns:1fr}
     .search{flex-direction:column}
     .search select,.search input{border-right:0;border-bottom:1px solid var(--line)}
     .search button{padding:12px}
@@ -116,13 +135,13 @@
     </a>
     <nav>
       <ul>
-        <li><a href="#" class="active">首頁</a></li>
         <li><a href="#courses">滑雪課程</a></li>
-        <li><a href="#resorts">合作雪場</a></li>
-        <li><a href="#coaches">教練團隊</a></li>
-        <li><a href="#">預約流程</a></li>
-        <li><a href="#">常見問題</a></li>
-        <li><a href="#">關於我們</a></li>
+        <li><a href="#safety">滑雪安全</a></li>
+        <li><a href="#tips">滑雪小知識</a></li>
+        <li><a href="#resorts">滑雪場介紹</a></li>
+        <li><a href="#intro">課程介紹</a></li>
+        <li><a href="#coaches">教練介紹</a></li>
+        <li><a href="#faq">常見問題</a></li>
       </ul>
     </nav>
     <div class="lang">🌐 繁體中文 ▾</div>
@@ -166,27 +185,30 @@
     <a class="qcard" href="#courses">
       <svg viewBox="0 0 48 48"><circle cx="28" cy="8" r="4"/><path d="M26 14 L18 26 L28 30 L24 40"/><path d="M18 26 L12 34"/><path d="M8 42 L40 34"/></svg>
       <h3>滑雪課程</h3><small>團體・私人・兒童</small></a>
+    <a class="qcard" href="#safety">
+      <svg viewBox="0 0 48 48"><path d="M24 5 L40 11 V23 C40 33 33 40 24 43 C15 40 8 33 8 23 V11Z"/><path d="M17 24 l5 5 l9 -10"/></svg>
+      <h3>滑雪安全</h3><small>護具・規則・防傷</small></a>
+    <a class="qcard" href="#tips">
+      <svg viewBox="0 0 48 48"><path d="M24 6 a12 12 0 0 1 7 21.7 V33 H17 v-5.3 A12 12 0 0 1 24 6z"/><path d="M18 38 H30 M20 43 H28"/></svg>
+      <h3>滑雪小知識</h3><small>穿搭・天氣・雪況</small></a>
     <a class="qcard" href="#resorts">
       <svg viewBox="0 0 48 48"><path d="M4 40 L18 14 L26 26 L32 18 L44 40Z"/><path d="M14 22 L18 14 L22 22"/></svg>
-      <h3>合作雪場</h3><small>北海道・長野・新潟</small></a>
+      <h3>滑雪場介紹</h3><small>北海道・長野・新潟</small></a>
+    <a class="qcard" href="#intro">
+      <svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M17 16 H31 M17 24 H31 M17 32 H25"/></svg>
+      <h3>課程介紹</h3><small>程度・流程・內容</small></a>
     <a class="qcard" href="#coaches">
       <svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42 C10 30 38 30 38 42"/></svg>
-      <h3>教練團隊</h3><small>中文・證照・經驗</small></a>
-    <a class="qcard" href="#">
-      <svg viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="32" rx="4"/><path d="M8 18 H40 M16 6 V14 M32 6 V14"/><path d="M17 30 l5 5 l9 -10"/></svg>
-      <h3>預約流程</h3><small>報名・付款・確認</small></a>
-    <a class="qcard" href="#">
-      <svg viewBox="0 0 48 48"><path d="M14 8 h20 l4 10 v22 h-28 v-22z"/><path d="M14 8 l6 8 l4 -4 l4 4 l6 -8"/></svg>
-      <h3>裝備租借</h3><small>雪衣・雪板・護具</small></a>
-    <a class="qcard" href="#">
+      <h3>教練介紹</h3><small>中文・證照・經驗</small></a>
+    <a class="qcard" href="#faq">
       <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M19 19 a5 5 0 1 1 7 5 c-2 1 -2 2 -2 4"/><circle cx="24" cy="34" r="1" fill="#0f3b5f"/></svg>
-      <h3>常見問題</h3><small>行前準備・天氣・保險</small></a>
+      <h3>常見問題</h3><small>預約・取消・保險</small></a>
   </div>
 
   <!-- Courses -->
   <section class="block" id="courses">
     <div class="sec-head">
-      <div><h2>熱門滑雪課程</h2><p>從零基礎到粉雪滑行，找到最適合你的課程。</p></div>
+      <div><h2>滑雪課程</h2><p>從零基礎到粉雪滑行，找到最適合你的課程。</p></div>
       <a class="btn-outline" href="#">瀏覽所有課程 ›</a>
     </div>
     <div class="courses">
@@ -203,10 +225,21 @@
     </div>
   </section>
 
+  <!-- Course intro -->
+  <section class="block" id="intro">
+    <div class="sec-head"><div><h2>課程介紹</h2><p>依程度循序漸進，每一堂課都有明確目標。</p></div></div>
+    <div class="steps">
+      <div><span>STEP 1</span><h3>入門</h3><p>認識裝備、穿脫雪板、平地移動與安全跌倒。</p></div>
+      <div><span>STEP 2</span><h3>初級</h3><p>綠線緩坡滑行、煞車與基本轉彎，學會搭纜車。</p></div>
+      <div><span>STEP 3</span><h3>中級</h3><p>連續轉彎、控制速度，挑戰紅線中級雪道。</p></div>
+      <div><span>STEP 4</span><h3>進階</h3><p>刻滑、粉雪與樹林滑行，享受日本頂級雪況。</p></div>
+    </div>
+  </section>
+
   <!-- Resorts -->
   <section class="block" id="resorts">
     <div class="sec-head">
-      <div><h2>合作雪場</h2><p>日本人氣粉雪雪場，中文教練現地教學。</p></div>
+      <div><h2>滑雪場介紹</h2><p>日本人氣粉雪雪場，中文教練現地教學。</p></div>
       <a class="btn-outline" href="#">雪場介紹 ›</a>
     </div>
     <div class="resorts">
@@ -216,21 +249,39 @@
     </div>
   </section>
 
-  <!-- Why us -->
-  <section class="block">
-    <div class="sec-head"><div><h2>為什麼選擇我們</h2><p>讓第一次滑雪，也能安心又好玩。</p></div></div>
-    <div class="why">
-      <div><b>100%</b>中文教學，溝通零距離</div>
-      <div><b>1:4</b>小班制，每位學員都被照顧</div>
-      <div><b>證照</b>教練具備 SAJ / JSBA / CASI 等資格</div>
-      <div><b>一站式</b>課程、裝備、交通諮詢一次搞定</div>
+  <!-- Safety -->
+  <section class="block" id="safety">
+    <div class="sec-head">
+      <div><h2>滑雪安全</h2><p>安全是最重要的第一課。</p></div>
+      <a class="btn-outline" href="#">完整安全須知 ›</a>
+    </div>
+    <div class="grid4">
+      <div class="info"><h3>🪖 護具一定要戴</h3><p>安全帽、護臀、護腕，初學者特別建議全套配備。</p></div>
+      <div class="info"><h3>🚦 雪場行進規則</h3><p>下方滑行者有優先權，停下時請靠雪道邊緣。</p></div>
+      <div class="info"><h3>🚡 纜車搭乘須知</h3><p>上下纜車前確認雪板方向，安全桿到站前再打開。</p></div>
+      <div class="info"><h3>🧊 天候與體能</h3><p>注意低溫、暴風雪與高山症狀，適時休息補水。</p></div>
     </div>
   </section>
+
+  <!-- Tips -->
+  <section class="block" id="tips">
+    <div class="sec-head">
+      <div><h2>滑雪小知識</h2><p>出發前先看，滑雪更輕鬆。</p></div>
+      <a class="btn-outline" href="#">看更多文章 ›</a>
+    </div>
+    <div class="articles">
+      <a class="article" href="#"><div class="pic" style="background:linear-gradient(150deg,#bfe0f7,#fff)"></div><div class="body"><small>穿搭</small><h3>第一次滑雪要穿什麼？洋蔥式穿搭全攻略</h3></div></a>
+      <a class="article" href="#"><div class="pic" style="background:linear-gradient(150deg,#f5c58a,#fff)"></div><div class="body"><small>入門</small><h3>單板還是雙板？新手怎麼選</h3></div></a>
+      <a class="article" href="#"><div class="pic" style="background:linear-gradient(150deg,#7db7e0,#fff)"></div><div class="body"><small>雪況</small><h3>什麼是粉雪？日本雪季月份與雪質</h3></div></a>
+    </div>
+  </section>
+
+
 
   <!-- Coaches -->
   <section class="block" id="coaches">
     <div class="sec-head">
-      <div><h2>教練團隊</h2><p>熱愛雪地、耐心細心的中文教練。</p></div>
+      <div><h2>教練介紹</h2><p>熱愛雪地、耐心細心的中文教練。</p></div>
       <a class="btn-outline" href="#">認識所有教練 ›</a>
     </div>
     <div class="coaches">
@@ -240,6 +291,19 @@
       <div class="coach"><div class="avatar" style="background:#f2a33a">D</div><b>教練 D</b><small>雙板・教學 4 年</small><span class="chip">SAJ</span><span class="chip">初學</span></div>
     </div>
   </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq">
+    <div class="sec-head"><div><h2>常見問題</h2><p>還有其他問題？歡迎透過 LINE 詢問我們。</p></div></div>
+    <div class="faq">
+      <details open><summary>完全沒滑過雪也可以上課嗎？</summary><p>可以！入門課程從穿裝備開始教，大部分學員半天內就能在緩坡上滑行。</p></details>
+      <details><summary>小朋友幾歲可以上課？</summary><p>兒童班建議 4 歲以上，教練會依孩子的體力與專注度調整節奏。</p></details>
+      <details><summary>需要自備裝備嗎？</summary><p>不需要，雪場均可租借雪板、雪鞋與雪衣，我們也可協助預約。</p></details>
+      <details><summary>天候不佳或想取消怎麼辦？</summary><p>因天候停課將全額退款或改期；個人取消依課前天數收取手續費。</p></details>
+      <details><summary>上課有包含保險嗎？</summary><p>建議出發前自行投保含滑雪活動的旅遊平安險，詳情請洽詢。</p></details>
+    </div>
+  </section>
+
 
   <div class="cta">
     <div><h2>今年冬天，一起走在滑雪路上</h2><p>名額有限，旺季（12 月底～2 月）建議提早預約。</p></div>
