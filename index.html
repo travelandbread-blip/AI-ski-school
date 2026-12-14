@@ -170,6 +170,15 @@
   .detail{margin-top:18px;background:var(--white);border:1.5px solid var(--blue);border-radius:12px}
   .detail summary{cursor:pointer;padding:16px 22px;font-weight:700;font-size:18px;color:var(--navy)}
   .detail-body{padding:0 22px 22px}
+  .fee{border-collapse:separate;border-spacing:0;width:100%;max-width:560px;border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+  .fee th,.fee td{padding:10px 12px;text-align:center;border-bottom:1px solid var(--line)}
+  .fee tr:last-child th,.fee tr:last-child td{border-bottom:0}
+  .fee thead th{background:var(--navy);color:#fff;font-weight:700}
+  .fee tbody th{text-align:left;background:#f1f6fb;color:var(--navy);white-space:nowrap}
+  .fee tbody th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+  .fee td{font-weight:700;color:var(--navy);white-space:nowrap}
+  .fee-note{margin-top:8px;font-size:13px;color:var(--muted)}
+  @media(max-width:640px){.fee{font-size:13px}.fee th,.fee td{padding:8px 6px}.fee tbody th small{font-size:11px;white-space:normal}}
   .detail .lead{color:var(--muted);margin-bottom:12px}
   .dl{display:grid;grid-template-columns:8em minmax(0,1fr);gap:10px 18px;font-size:15px;border-top:1px solid var(--line);padding-top:14px}
   .dl dt{color:var(--navy);font-weight:700}
@@ -347,7 +356,17 @@
           <dt>課程內容</dt><dd>SKI 雙板／SB 單板，基礎－進階課程</dd>
           <dt>課程地點</dt><dd>白馬乘鞍為主，白馬以外地區也可配合安排</dd>
           <dt>課程時間</dt><dd>白天：半天 2.5hr 9:30–12:00／13:00–15:30；全天 6hr 9:30–15:30（含中間休息 1hr）<br>夜場：2.5hr 18:00–20:30</dd>
-          <dt>課程費用</dt><dd>半天 2.5hr ¥45,000／全天 6hr ¥70,000／夜場 2.5hr ¥35,000<br>3 位以上每位增加 ¥5,000（全天：1–2 人 ¥70,000、3 人 ¥75,000、4 人 ¥80,000）</dd>
+          <dt>課程費用</dt><dd>
+            <table class="fee">
+              <thead><tr><th>時段</th><th>1–2 人</th><th>3 人</th><th>4 人</th></tr></thead>
+              <tbody>
+                <tr><th>半天 2.5hr<small>9:30–12:00／13:00–15:30</small></th><td>¥45,000</td><td>¥50,000</td><td>¥55,000</td></tr>
+                <tr><th>全天 6hr<small>9:30–15:30</small></th><td>¥70,000</td><td>¥75,000</td><td>¥80,000</td></tr>
+                <tr><th>夜場 2.5hr<small>18:00–20:30</small></th><td>¥35,000</td><td>¥40,000</td><td>¥45,000</td></tr>
+              </tbody>
+            </table>
+            <p class="fee-note">※ 價格為整堂課總費用（非每人）。1–2 人同價，第 3 位起每位加 ¥5,000，最多 4 人。</p>
+          </dd>
           <dt>費用包含</dt><dd>教學課程費用</dd>
           <dt>費用不包含</dt><dd>當天雪票、雪具租借、保險</dd>
           <dt>教練學員比</dt><dd>小班制教學，最多一對四，確保每位學生都能得到完善照顧</dd>
