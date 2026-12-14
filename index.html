@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>走在滑雪的路上｜白馬中文滑雪教學</title>
 <meta name="claude:search" content="A Traditional Chinese homepage for a Hakuba, Japan ski school with Chinese-speaking instructors. Visitors browse ski courses with prices, safety tips, beginner articles, ski resort cards, a course level guide, coach profiles and an FAQ. Snowy mountain photo hero, white and navy blue layout, like a travel or ski lesson booking site.">
-<meta name="description" content="住在長野的台灣人，帶你認識白馬的雪。中文滑雪教練、SKI/SB 私人課程、白馬揪團、Freeski 進階課程。">
+<meta name="description" content="住在長野的台灣人，帶你認識白馬的雪。中文滑雪教練 SKI/SB 私人課程。">
 <style>
   :root{
     --navy:#0f3b5f; --blue:#1f6fa8; --ice:#eaf4fb; --line:#d6e6f2;
@@ -63,6 +63,11 @@
 
   /* Courses */
   .courses{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .courses.single{grid-template-columns:1fr}
+  .courses.single .course{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)}
+  .courses.single .pic{height:100%;aspect-ratio:auto}
+  .courses.single .body{padding:28px 32px}
+  .courses.single h3{font-size:26px}
   .course .body{padding:18px 20px 20px}
   .course h3{font-size:20px;margin:8px 0 4px}
   .course .for{color:var(--muted);font-size:14px;min-height:46px}
@@ -166,7 +171,7 @@
     .quick{grid-template-columns:repeat(4,1fr);margin-top:24px}
     .courses,.articles{grid-template-columns:repeat(2,1fr)}
     .resorts,.steps,.coaches{grid-template-columns:repeat(2,1fr)}
-    .safety,.kit,.fs,.services{grid-template-columns:1fr}
+    .safety,.kit,.fs,.services,.courses.single .course{grid-template-columns:1fr}
     .days{grid-template-columns:repeat(2,1fr)}
     .flow{grid-template-columns:1fr}
     .flow div{border-right:0;border-bottom:1px solid var(--line)}
@@ -229,7 +234,7 @@
 
 <main class="wrap">
   <div class="quick">
-    <a class="qcard" href="#courses"><svg viewBox="0 0 48 48"><circle cx="28" cy="8" r="4"/><path d="M26 14 L18 26 L28 30 L24 40"/><path d="M18 26 L12 34"/><path d="M8 42 L40 34"/></svg><h3>滑雪課程</h3><small>揪團・私人・Freeski</small></a>
+    <a class="qcard" href="#courses"><svg viewBox="0 0 48 48"><circle cx="28" cy="8" r="4"/><path d="M26 14 L18 26 L28 30 L24 40"/><path d="M18 26 L12 34"/><path d="M8 42 L40 34"/></svg><h3>滑雪課程</h3><small>SKI / SB 私人課程</small></a>
     <a class="qcard" href="#safety"><svg viewBox="0 0 48 48"><path d="M24 5 L40 11 V23 C40 33 33 40 24 43 C15 40 8 33 8 23 V11Z"/><path d="M17 24 l5 5 l9 -10"/></svg><h3>滑雪安全</h3><small>護具・保險・防傷</small></a>
     <a class="qcard" href="#tips"><svg viewBox="0 0 48 48"><path d="M24 6 a12 12 0 0 1 7 21.7 V33 H17 v-5.3 A12 12 0 0 1 24 6z"/><path d="M18 38 H30 M20 43 H28"/></svg><h3>滑雪小知識</h3><small>新手指南・交通</small></a>
     <a class="qcard" href="#resorts"><svg viewBox="0 0 48 48"><path d="M4 40 L18 14 L26 26 L32 18 L44 40Z"/><path d="M14 22 L18 14 L22 22"/></svg><h3>滑雪場介紹</h3><small>白馬 7 大雪場</small></a>
@@ -241,27 +246,12 @@
   <!-- 滑雪課程 -->
   <section class="block" id="courses">
     <div class="sec-head">
-      <div><h2>滑雪課程</h2><p>第一次滑雪、想更進步、還是想挑戰鬆雪與公園，都有適合你的課程。</p></div>
-      <a class="btn-outline" href="https://sukiontheway.com/service/" target="_blank" rel="noopener">完整課程資訊 ›</a>
+      <div><h2>滑雪課程</h2><p>配合你的時間與程度，一對一到一對四的中文私人課程，從第一次滑雪到進階都能學。</p></div>
+      <a class="btn-outline" href="https://sukiontheway.com/service/ski-snowboard-private-lesson/" target="_blank" rel="noopener">完整課程資訊 ›</a>
     </div>
-    <div class="courses">
+    <div class="courses single">
       <article class="card course">
-        <img class="pic" src="assets/img/norikura.jpg" alt="白馬乘鞍溫泉滑雪場雪景">
-        <div class="body">
-          <span class="tag">第一次滑雪推薦</span>
-          <h3>白馬揪團・4 人行</h3>
-          <p class="for">全包式行程：長野－白馬包車、民宿住宿、雪具與 3 天全日滑雪課程，從 0 開始學。</p>
-          <dl>
-            <dt>行程</dt><dd>5 天 4 夜（3 天全日課程）</dd>
-            <dt>地點</dt><dd>白馬乘鞍</dd>
-            <dt>師生比</dt><dd>最多 1：4</dd>
-          </dl>
-          <div class="price">¥178,000 <small>／人（4 人同行）</small></div>
-          <a class="more" href="https://sukiontheway.com/service/lesson-first-time/" target="_blank" rel="noopener">查看行程內容 ›</a>
-        </div>
-      </article>
-      <article class="card course">
-        <img class="pic" src="assets/img/why-coach.jpg" alt="為什麼需要請滑雪教練">
+        <img class="pic" src="assets/img/norikura.jpg" alt="白馬乘鞍溫泉滑雪場">
         <div class="body">
           <span class="tag">SKI / SB</span>
           <h3>私人課程 Private Lesson</h3>
@@ -275,32 +265,14 @@
           <a class="more" href="https://sukiontheway.com/service/ski-snowboard-private-lesson/" target="_blank" rel="noopener">查看課程內容 ›</a>
         </div>
       </article>
-      <article class="card course">
-        <img class="pic" src="assets/img/freeski-camp.jpg" alt="白馬 Free Ski Camp 上課情形">
-        <div class="body">
-          <span class="tag">中高級</span>
-          <h3>Freeski・Mogul／Backcountry 嚮導</h3>
-          <p class="for">紅線可併腿下山的雪友，一起挑戰鬆雪、樹林、公園跳台與饅頭。</p>
-          <dl>
-            <dt>內容</dt><dd>FreeRide／Park／Backcountry 翻譯</dd>
-            <dt>地點</dt><dd>五龍＆47、白馬乘鞍、栂池、八方</dd>
-            <dt>師生比</dt><dd>最多 1：2</dd>
-          </dl>
-          <div class="price">¥30,000 起 <small>半天／全天 ¥55,000</small></div>
-          <a class="more" href="https://sukiontheway.com/service/freeski-backcountry/" target="_blank" rel="noopener">查看課程內容 ›</a>
-        </div>
-      </article>
     </div>
     <div class="season">📅 開課期間：雪場開始營業（約 12 月初）～雪季結束（4 月底、5 月初）。4 月依雪況可能移至北海道中山峠或長野志賀高原。</div>
 
-    <h3 class="sub">課程費用一覽</h3>
+    <h3 class="sub">私人課程費用</h3>
     <div class="scroll"><table class="price-table">
       <thead><tr><th>課程</th><th>時間</th><th>費用</th><th>師生比</th><th>包含／不包含</th></tr></thead>
       <tbody>
         <tr><td><b>私人課程 SKI/SB</b></td><td>半天 2.5hr 9:30–12:00／13:00–15:30<br>全天 6hr 9:30–15:30（含休息 1hr）<br>夜場 2.5hr 18:00–20:30</td><td>半天 ¥45,000<br>全天 1–2人 ¥70,000／3人 ¥75,000／4人 ¥80,000<br>夜場 ¥35,000<br>3 位以上每位 +¥5,000</td><td>最多 1:4</td><td>含教學費。不含雪票、雪具租借、保險。全天來回接送；半天單程接送</td></tr>
-        <tr><td><b>Freeski 課程</b></td><td>半天 2.5hr 10:30–12:30／13:30–16:00<br>全天 6hr 9:30–16:30<br>夜場 2.5hr 18:00–20:30</td><td>半天 ¥30,000（+1人 ¥5,000）<br>全天 ¥55,000（+1人 ¥7,000）<br>夜場 ¥25,000（+1人 ¥3,000）</td><td>最多 1:2</td><td>不含雪票、雪具租借、保險；白馬以外地區另計。可協助接送／租借雪具</td></tr>
-        <tr><td><b>白馬揪團・4 人行</b></td><td>5 天 4 夜，3 天全日課程 10:00–16:00</td><td>每人 ¥178,000（4 人同行，依人數調整）</td><td>最多 1:4</td><td>含 4 晚民宿（含早餐）、長野－白馬來回包車、3 天雪具、3 天課程、晚餐接送、超市／溫泉接送 1 次。不含午餐、雪票、雪衣褲、保險、溫泉費</td></tr>
-        <tr><td><b>Backcountry 嚮導翻譯</b></td><td>依行程</td><td>請洽詢</td><td>—</td><td>與白馬在地嚮導公司合作並協助翻譯</td></tr>
       </tbody></table></div>
 
     <h3 class="sub">其他服務</h3>
@@ -377,9 +349,8 @@
       <a class="card article" href="https://sukiontheway.com/hakuba-onsen/" target="_blank" rel="noopener"><div class="pic ph">白馬溫泉攻略</div><div class="body"><span class="tag">白馬攻略</span><h3>白馬溫泉攻略</h3><p>滑完雪脫下硬邦邦的雪鞋，整理白馬主要日歸溫泉。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/白馬觀光/" target="_blank" rel="noopener"><img class="pic" src="assets/img/kanko.jpg" alt=""><div class="body"><span class="tag">白馬攻略</span><h3>白馬不滑雪好去處：觀光纜車／景點</h3><p>來白馬不打算滑雪？還有許多適合觀光與放鬆的好地方。</p></div></a>
     </div>
-    <h3 class="sub">鬆雪・進階</h3>
+    <h3 class="sub">鬆雪・雪場攻略</h3>
     <div class="articles">
-      <a class="card article" href="https://sukiontheway.com/白馬free-ski-camp/" target="_blank" rel="noopener"><img class="pic" src="assets/img/freeski-camp.jpg" alt=""><div class="body"><span class="tag">進階課程</span><h3>白馬 Free Ski Camp</h3><p>由日本前國家隊選手遠山巧授課，Simon 擔任翻譯與助教。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/happo-powder/" target="_blank" rel="noopener"><img class="pic" src="assets/img/happo.jpg" alt=""><div class="body"><span class="tag">鬆雪攻略</span><h3>八方尾根滑雪場－鬆雪 Powder 篇</h3><p>綠線泛紅、紅線泛黑？八方有非常 Open 的鬆雪滑道。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/tsugaike-part2-powder/" target="_blank" rel="noopener"><div class="pic ph">栂池高原滑雪場－</div><div class="body"><span class="tag">鬆雪攻略</span><h3>栂池高原滑雪場－鬆雪 Powder 篇 DBD</h3><p>栂池最好玩的鬆雪區 DBD 使用方法與滑道介紹。</p></div></a>
       <a class="card article" href="https://sukiontheway.com/charmant_ski/" target="_blank" rel="noopener"><img class="pic" src="assets/img/charmant.jpg" alt=""><div class="body"><span class="tag">鬆雪攻略</span><h3>新潟・夏爾曼火打滑雪場 鬆雪攻略</h3><p>白馬妙高野澤滑膩了？不大但鬆雪滑到飽的雪場。</p></div></a>
@@ -424,7 +395,7 @@
       <div><span>STEP 1</span><h3>入門・第一次滑雪</h3><p>滑雪器材基本知識、陪同租借雪具、穿脫雪板與平地移動、上下纜車技巧。</p></div>
       <div><span>STEP 2</span><h3>初級・學會控制</h3><p>SKI：A 字煞車、轉彎<br>SB：橫滑、落葉飄<br>進度快者邁向 S turn。</p></div>
       <div><span>STEP 3</span><h3>中級・進階技巧</h3><p>連續轉彎、速度控制、修正滑行姿勢，可往 Carving 或 Mogul 饅頭發展。</p></div>
-      <div><span>STEP 4</span><h3>Freeski・挑戰地形</h3><p>Powder 鬆雪、Tree run 樹林、Switch 背滑、Kicker 跳台、Box/Rail 與平轉 180／360。</p></div>
+      <div><span>STEP 4</span><h3>進階・挑戰地形</h3><p>刻滑、鬆雪、樹林與各種地形，在教練帶領下享受日本頂級雪況。</p></div>
     </div>
 
     <div class="flow-title">報名流程</div>
@@ -436,32 +407,6 @@
       <div><b>5. 雪場見！</b>上課前於日本支付課程尾款</div>
     </div>
 
-    <h3 class="sub">白馬揪團・4 人行 行程</h3>
-    <div class="days">
-      <div><b>Day 1</b>長野－白馬 專車接送</div>
-      <div><b>Day 2</b>白馬全日滑雪課程</div>
-      <div><b>Day 3</b>白馬全日滑雪課程</div>
-      <div><b>Day 4</b>白馬全日滑雪課程</div>
-      <div><b>Day 5</b>專車接送－長野</div>
-    </div>
-    <p class="mini">課程內容：滑雪器材基本知識／陪同租借雪具／初學技巧、上下纜車技巧／SKI：A 字煞車、轉彎；SB：橫滑、落葉飄；進度快者邁向 S turn（實際內容依情況調整）。全天 6hr 含午餐休息與接送，實際雪場教學約 5 小時。</p>
-
-    <h3 class="sub">Freeski 課程內容</h3>
-    <p class="mini">學會滑雪的下一步：Carving、Mogul 饅頭或 Freestyle——衝樹林、衝鬆雪、上跳台、上 Box 都可統稱 Freeski。上課所需程度：紅線可併腿下山。建議上午上課、下午練習，進步更快。建議裝備：安全帽、護具；鬆雪課程建議 SKI 板寬 100–110mm。</p>
-    <div class="fs">
-      <div class="card"><div class="body"><h3>FreeRide</h3><ul class="chips"><li>Freeride 基礎滑行</li><li>Powder 鬆雪</li><li>Tree run 樹林</li><li>Switch 背滑</li><li>Ollie / Nollie 豚跳</li><li>Tail / Nose Press</li><li>Terrain Jump 地形平轉 180 / 360</li><li>Terrain Switch 背滑平轉 180 / 360</li><li>Butter</li></ul><p class="mini">地點：白馬乘鞍／五龍＆47／栂池／八方尾根</p></div></div>
-      <div class="card"><div class="body"><h3>Park</h3><ul class="chips"><li>Kicker 跳台</li><li>Straight Jump 直跳</li><li>Shifty</li><li>Safety / Japan / Mute / Tail Grab 抓板</li><li>Spin 180 / 360</li><li>Switch 180 / 360</li><li>Jib Box / Rail</li><li>50/50</li><li>Backside / Frontside</li><li>270 out</li></ul><p class="mini">地點：五龍＆47（也可安排栂池）；夜場：五龍</p></div></div>
-      <div class="card"><div class="body"><h3>Backcountry 嚮導翻譯</h3><p class="mini">與白馬在地 Backcountry 公司合作，協助翻譯，更安全地享受 Backcountry：</p><ul class="plain"><li><b>Color Sport Club</b>：白馬主要嚮導公司，Backcountry 領頭羊</li><li><b>番亭</b>：SBer 比例較高，參加人數多</li><li><b>Evergreen</b>：白馬老牌國際滑雪學校內嚮導，英文 OK</li></ul></div></div>
-    </div>
-
-    <h3 class="sub">取消條款</h3>
-    <div class="scroll"><table class="price-table">
-      <thead><tr><th>課程</th><th>取消規定</th></tr></thead>
-      <tbody>
-        <tr><td>白馬揪團・4 人行</td><td>21 天前：訂金全額退款／10–20 天前：收 50%／0–9 天：收 100%</td></tr>
-        <tr><td>Freeski 課程</td><td>10 天前：訂金全額退款／7–10 天前：收 50%／3–6 天：收 70%／0–2 天：收 100%</td></tr>
-        <tr><td>私人課程</td><td>請洽詢</td></tr>
-      </tbody></table></div>
   </section>
 
   <!-- 教練介紹 -->
@@ -499,16 +444,16 @@
   <section class="block" id="faq">
     <div class="sec-head"><div><h2>常見問題</h2><p>還有其他問題？歡迎透過官方 LINE @travelandbread 詢問。</p></div></div>
     <div class="faq">
-      <details open><summary>完全沒滑過雪也可以上課嗎？</summary><p>可以！入門課程從滑雪器材知識、陪同租借雪具開始，教你上下纜車與基本煞車轉彎。第一次滑雪推薦「白馬揪團・4 人行」。</p></details>
+      <details open><summary>完全沒滑過雪也可以上課嗎？</summary><p>可以！入門課程從滑雪器材知識、陪同租借雪具開始，教你上下纜車與基本煞車轉彎。第一次滑雪也很推薦私人課程，教練會依你的步調調整。</p></details>
       <details><summary>要學單板（SB）還是雙板（SKI）？</summary><p>兩種都能教，各有優缺點。可以先看部落格文章〈選擇雙板還是單板？〉，或直接在 LINE 跟教練討論。</p></details>
       <details><summary>在哪裡上課？什麼時候可以上課？</summary><p>以白馬地區為主（私人課程以白馬乘鞍為主），白馬以外地區也可配合安排。開課期間約 12 月初～4 月底、5 月初。</p></details>
-      <details><summary>課程費用包含哪些？</summary><p>私人課程與 Freeski 課程費用為教學費用，不包含當天雪票、雪具租借與保險。揪團方案含住宿、包車、雪具與課程，不含雪票、雪衣褲、午餐與保險。</p></details>
+      <details><summary>課程費用包含哪些？</summary><p>私人課程費用為教學費用，不包含當天雪票、雪具租借與保險。</p></details>
       <details><summary>需要自備裝備嗎？</summary><p>雪板、雪鞋、雪杖、雪衣褲、安全帽都可在雪場租借；風鏡、手套、雪襪、圍脖、保暖內層需自行準備。詳見〈滑雪前／滑雪裝備須知〉。</p></details>
-      <details><summary>如何付款？可以取消嗎？</summary><p>報名後支付 50% 訂金，可用台灣／日本銀行轉帳或信用卡（酌收 2% 手續費），尾款於日本上課前支付。取消費用依課程而定，例如揪團方案：21 天前全額退訂金、10–20 天前收 50%、0–9 天收 100%。</p></details>
+      <details><summary>如何付款？可以取消嗎？</summary><p>報名後支付 50% 訂金，可用台灣／日本銀行轉帳或信用卡（酌收 2% 手續費），尾款於日本上課前支付。取消規定請洽詢。</p></details>
       <details><summary>需要買保險嗎？</summary><p>滑雪伴隨運動傷害風險，強烈建議出發前投保含滑雪活動的旅遊平安險。</p></details>
-      <details><summary>有接送服務嗎？</summary><p>私人課程全天提供來回接送；半天課程提供單程接送（上午課程僅去程、下午課程僅回程）。Freeski 課程可協助雪場接送。揪團方案含長野－白馬來回包車。</p></details>
-      <details><summary>可以晚上上課嗎？</summary><p>可以，私人課程與 Freeski 課程都有夜場 18:00–20:30（2.5 小時）。</p></details>
-      <details><summary>超過 2 個人一起上課怎麼算？</summary><p>私人課程全天 1–2 人 ¥70,000、3 人 ¥75,000、4 人 ¥80,000，最多 1 對 4。Freeski 課程每增加 1 人另加費用，最多 1 對 2。</p></details>
+      <details><summary>有接送服務嗎？</summary><p>私人課程全天提供來回接送；半天課程提供單程接送（上午課程僅去程、下午課程僅回程）。</p></details>
+      <details><summary>可以晚上上課嗎？</summary><p>可以，私人課程有夜場 18:00–20:30（2.5 小時）。</p></details>
+      <details><summary>超過 2 個人一起上課怎麼算？</summary><p>私人課程半天 ¥45,000（3 位以上每位 +¥5,000）；全天 1–2 人 ¥70,000、3 人 ¥75,000、4 人 ¥80,000，最多 1 對 4。</p></details>
       <details><summary>4 月還能上課嗎？</summary><p>可以，4 月會依雪況，可能移地至北海道中山峠滑雪場或長野志賀高原滑雪場。</p></details>
       <details><summary>可以幫忙安排住宿嗎？</summary><p>報名課程的學員可用優惠價入住白馬五龍民宿 Pension Violette（每晚 1 人 ¥10,500／2 人每位 ¥9,500，最少 2 晚），民宿每天早上提供雪場接駁。</p></details>
       <details><summary>夏天也有活動嗎？</summary><p>有！春夏秋有白馬登山／健行導覽、公路車與登山越野車，以及 6 人以上的客製小團。</p></details>
