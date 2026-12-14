@@ -177,6 +177,7 @@
   .fee tbody th{text-align:left;background:#f1f6fb;color:var(--navy);white-space:nowrap}
   .fee tbody th small{display:block;font-weight:400;color:var(--muted);font-size:12px}
   .fee td{font-weight:700;color:var(--navy);white-space:nowrap}
+  .cancel{margin-top:10px}.cancel .fee{max-width:460px}
   .fee-note{margin-top:8px;font-size:13px;color:var(--muted)}
   @media(max-width:640px){.fee{font-size:13px}.fee th,.fee td{padding:8px 6px}.fee tbody th small{font-size:11px;white-space:normal}}
   .detail .lead{color:var(--muted);margin-bottom:12px}
@@ -318,7 +319,7 @@
     <a class="qcard" href="#coaches"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42 C10 30 38 30 38 42"/></svg><h3>教練介紹</h3><small>6 位證照教練</small></a>
     <a class="qcard" href="#intro"><svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M17 16 H31 M17 24 H31 M17 32 H25"/></svg><h3>課程介紹</h3><small>程度・學習內容</small></a>
     <a class="qcard" href="#flow"><svg viewBox="0 0 48 48"><rect x="8" y="10" width="32" height="30" rx="3"/><path d="M8 18 H40 M16 6 V14 M32 6 V14"/><path d="M17 29 L22 34 L31 24"/></svg><h3>報名流程</h3><small>5 步驟輕鬆預約</small></a>
-    <a class="qcard" href="#faq"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M19 19 a5 5 0 1 1 7 5 c-2 1 -2 2 -2 4"/><circle cx="24" cy="34" r="1" fill="#0f3b5f"/></svg><h3>常見問題</h3><small>付款・接送・裝備</small></a>
+    <a class="qcard" href="#faq"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M19 19 a5 5 0 1 1 7 5 c-2 1 -2 2 -2 4"/><circle cx="24" cy="34" r="1" fill="#0f3b5f"/></svg><h3>常見問題</h3><small>付款・取消・接送</small></a>
     <a class="qcard" href="#safety"><svg viewBox="0 0 48 48"><path d="M24 5 L40 11 V23 C40 33 33 40 24 43 C15 40 8 33 8 23 V11Z"/><path d="M17 24 l5 5 l9 -10"/></svg><h3>滑雪安全</h3><small>護具・保險・防傷</small></a>
     <a class="qcard" href="#resorts"><svg viewBox="0 0 48 48"><path d="M4 40 L18 14 L26 26 L32 18 L44 40Z"/><path d="M14 22 L18 14 L22 22"/></svg><h3>滑雪場介紹</h3><small>白馬 7 大雪場</small></a>
     <a class="qcard" href="#tips"><svg viewBox="0 0 48 48"><path d="M24 6 a12 12 0 0 1 7 21.7 V33 H17 v-5.3 A12 12 0 0 1 24 6z"/><path d="M18 38 H30 M20 43 H28"/></svg><h3>滑雪小知識</h3><small>新手指南・交通</small></a>
@@ -457,6 +458,17 @@
       <details><summary>課程費用包含哪些？</summary><p>私人課程費用為教學費用，不包含當天雪票、雪具租借與保險。</p></details>
       <details><summary>需要自備裝備嗎？</summary><p>雪板、雪鞋、雪杖、雪衣褲、安全帽都可在雪場租借；風鏡、手套、雪襪、圍脖、保暖內層需自行準備。詳見〈滑雪前／滑雪裝備須知〉。</p></details>
       <details><summary>如何付款？</summary><p>現金／信用卡。</p></details>
+      <details><summary>取消政策？</summary><div class="cancel">
+        <table class="fee">
+          <thead><tr><th>取消時間</th><th>費用</th></tr></thead>
+          <tbody>
+            <tr><th>上課 21 天前</th><td>訂金全額退款</td></tr>
+            <tr><th>上課前 20～10 天</th><td>酌收課程費用 50%</td></tr>
+            <tr><th>上課前 9 天～當天</th><td>酌收課程費用 100%</td></tr>
+          </tbody>
+        </table>
+        <p class="fee-note">※ 退還款項將另扣除原價 5% 手續費。<br>※ 上課前 20 日內如遇不可抗力因素，酌收費用可轉為下一次預約的費用，課程再重新安排。</p>
+      </div></details>
       <details><summary>需要買保險嗎？</summary><p>滑雪伴隨運動傷害風險，強烈建議出發前投保含滑雪活動的旅遊平安險。</p></details>
       <details><summary>有接送服務嗎？</summary><p>有，免費接送，僅提供飯店⇄雪場接送。</p></details>
       <details><summary>可以晚上上課嗎？</summary><p>可以，私人課程有夜場 18:00–20:30（2.5 小時）。</p></details>
