@@ -698,12 +698,12 @@
   .hero-cta .ghost{border:1.5px solid #fff}
 
   /* Quick cards */
-  .quick{display:grid;grid-template-columns:repeat(8,1fr);gap:12px;margin-top:-44px;position:relative}
-  .qcard{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:22px 10px;text-align:center;transition:.2s;box-shadow:0 6px 18px rgba(15,59,95,.06)}
+  .quick{display:grid;grid-template-columns:repeat(9,1fr);gap:12px;margin-top:-44px;position:relative}
+  .qcard{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:22px 4px;text-align:center;transition:.2s;box-shadow:0 6px 18px rgba(15,59,95,.06)}
   .qcard:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(15,59,95,.12)}
   .qcard svg{width:42px;height:42px;stroke:var(--navy);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
   .qcard .qt{display:block;font-size:17px;margin-top:10px;color:var(--text)}
-  .qcard small{color:var(--muted);font-size:13px}
+  .qcard small{color:var(--muted);font-size:12px;white-space:nowrap;display:block}
 
   /* Sections */
   section.block{margin-top:72px}
@@ -883,6 +883,7 @@
   @media (max-width:1100px){
     nav ul{display:none}
     .quick{grid-template-columns:repeat(4,1fr);margin-top:24px}
+    .qphilo{grid-column:1/-1}
     .courses,.articles{grid-template-columns:repeat(2,1fr)}
     .resorts,.steps,.coaches{grid-template-columns:repeat(2,1fr)}
     .safety,.kit,.fs,.services,.courses.single .course{grid-template-columns:1fr}
@@ -924,6 +925,7 @@
     </div>
     <nav>
       <ul>
+        <li><a href="#philosophy">教學理念</a></li>
         <li><a href="#courses">滑雪課程</a></li>
         <li><a href="#coaches">教練介紹</a></li>
         <li><a href="#intro">課程介紹</a></li>
@@ -938,6 +940,7 @@
   </div>
   <nav class="menu-panel" id="menuPanel" hidden>
     <div class="wrap">
+      <a href="#philosophy">教學理念</a>
       <a href="#courses">滑雪課程</a>
       <a href="#course-detail" class="js-detail">完整課程資訊</a>
       <a href="#coaches">教練介紹</a>
@@ -972,6 +975,7 @@
 
 <main class="wrap">
   <div class="quick">
+    <a class="qcard qphilo" href="#philosophy"><svg viewBox="0 0 48 48"><path d="M24 40 C10 31 6 23 6 16 a9 9 0 0 1 18 -3 a9 9 0 0 1 18 3 c0 7 -4 15 -18 24z"/></svg><strong class="qt">教學理念</strong><small>SKI YOUR WAY</small></a>
     <a class="qcard" href="#courses"><svg viewBox="0 0 48 48"><circle cx="28" cy="8" r="4"/><path d="M26 14 L18 26 L28 30 L24 40"/><path d="M18 26 L12 34"/><path d="M8 42 L40 34"/></svg><strong class="qt">滑雪課程</strong><small>SKI / SB 私人課程</small></a>
     <a class="qcard" href="#coaches"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42 C10 30 38 30 38 42"/></svg><strong class="qt">教練介紹</strong><small>6 位證照教練</small></a>
     <a class="qcard" href="#intro"><svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M17 16 H31 M17 24 H31 M17 32 H25"/></svg><strong class="qt">課程介紹</strong><small>程度・學習內容</small></a>
