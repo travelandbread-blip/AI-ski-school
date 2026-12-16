@@ -45,7 +45,7 @@
   "url": "https://ski-lesson.sukiontheway.com/",
   "logo": "https://ski-lesson.sukiontheway.com/assets/img/apple-touch-icon.png",
   "slogan": "Learn. Explore. Keep Skiing.",
-  "description": "日本白馬在地中文滑雪教練團隊，提供 Ski 雙板、Snowboard 單板、私人滑雪課程、兒童及初學者教學。由具專業證照的教練指導，陪伴你安心享受白馬滑雪旅行。",
+  "description": "日本白馬在地中文滑雪教練團隊，提供 Ski 雙板、Snowboard 單板、私人滑雪課程、兒童及初學者教學。由具專業證照的教練指導，陪伴你安心享受白馬滑雪旅行。 教學理念：Learn. Explore. Keep Skiing.——學習、探索、不斷滑雪。",
   "email": "sungppppp1017@gmail.com",
   "telephone": "+81-80-2391-7229",
   "parentOrganization": {
@@ -634,7 +634,7 @@
     "name": "4 月還能上課嗎？",
     "acceptedAnswer": {
      "@type": "Answer",
-     "text": "可以，4 月會依雪況安排上課。"
+     "text": "基本上建議 3 月底前來比較好，4 月雪況較不穩定。"
     }
    }
   ]
@@ -766,6 +766,11 @@
   /* Coaches */
   .coaches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .coach{padding:22px;text-align:center}
+  .philo{text-align:center;margin:56px auto 0;max-width:760px}
+  .philo-en{font-size:26px;font-weight:800;letter-spacing:3px;color:var(--navy)}
+  .philo-zh{margin-top:6px;color:var(--muted);font-size:17px;letter-spacing:1px}
+  @media(max-width:640px){.philo{margin-top:36px}.philo-en{font-size:20px;letter-spacing:1.5px}.philo-zh{font-size:15px}}
+
   .avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:32px;color:var(--white);font-weight:700;object-fit:cover}
   .coach h3{font-size:18px}
   .coach small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
@@ -966,6 +971,12 @@
     <a class="qcard" href="#tips"><svg viewBox="0 0 48 48"><path d="M24 6 a12 12 0 0 1 7 21.7 V33 H17 v-5.3 A12 12 0 0 1 24 6z"/><path d="M18 38 H30 M20 43 H28"/></svg><strong class="qt">滑雪小知識</strong><small>新手指南・交通</small></a>
   </div>
 
+  <!-- 教學理念 -->
+  <section class="philo" aria-label="我們的教學理念">
+    <p class="philo-en">Learn. Explore. Keep Skiing.</p>
+    <p class="philo-zh">學習、探索、不斷滑雪，就是我們的理念。</p>
+  </section>
+
   <!-- 滑雪課程 -->
   <section class="block" id="courses">
     <div class="sec-head">
@@ -1119,7 +1130,7 @@
       <details><summary>有接送服務嗎？</summary><p>有，免費接送，僅提供飯店⇄雪場接送。</p></details>
       <details><summary>可以晚上上課嗎？</summary><p>可以，私人課程有夜場 18:00–20:30（2.5 小時）。</p></details>
       <details><summary>超過 2 個人一起上課怎麼算？</summary><p>私人課程半天 ¥45,000（3 位以上每位 +¥5,000）；全天 1–2 人 ¥70,000、3 人 ¥75,000、4 人 ¥80,000，最多 1 對 4。</p></details>
-      <details><summary>4 月還能上課嗎？</summary><p>可以，4 月會依雪況安排上課。</p></details>
+      <details><summary>4 月還能上課嗎？</summary><p>基本上建議 3 月底前來比較好，4 月雪況較不穩定。</p></details>
     </div>
   </section>
 
