@@ -766,6 +766,19 @@
   /* Coaches */
   .coaches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .coach{padding:22px;text-align:center}
+  .rv-sum{display:flex;align-items:center;gap:14px;padding:16px 20px;margin-bottom:16px}
+  .rv-sum .g{width:34px;height:34px;flex:none}
+  .rv-sum small{display:block;color:var(--muted);font-size:13px}
+  .rv-score{font-size:24px;color:var(--navy)}
+  .rv-stars{color:#f5b400;letter-spacing:2px}
+  .reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .review{padding:20px}
+  .rv-top{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+  .rv-top small{display:block;color:var(--muted);font-size:12px}
+  .rv-av{width:38px;height:38px;border-radius:50%;background:var(--ice);color:var(--navy);display:grid;place-items:center;font-weight:700;flex:none}
+  .review p{color:var(--text);font-size:15px;margin-top:6px}
+  @media(max-width:900px){.reviews{grid-template-columns:1fr}}
+
   .avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:32px;color:var(--white);font-weight:700;object-fit:cover}
   .coach h3{font-size:18px}
   .coach small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
@@ -1065,6 +1078,35 @@
         <ul class="certs"><li>加拿大單板指導員 CASI Lv1</li></ul>
         <p>從第一次嘗試單板滑雪後就徹底愛上這項運動，希望能讓身邊朋友可以在安全的環境下學習滑雪、愛上滑雪而去考取滑雪指導員資格。</p><p>接觸滑雪多年，一路走來在學習的路上，也是跌跌撞撞經歷不少挫折。所以致力於讓學員能在安心安全的狀態下，用適合自己的方式挑戰滑雪，並從此愛上滑雪！</p>
       </article>
+    </div>
+  </section>
+
+  <!-- 學員評價 -->
+  <section class="block" id="reviews">
+    <div class="sec-head">
+      <div><h2>學員真實評價</h2><p>來自 Google 地圖的學員評價。</p></div>
+      <a class="btn-outline" href="https://maps.app.goo.gl/4WYU3c2DtQ661tVr7" target="_blank" rel="noopener">查看全部 Google 評價 ›</a>
+    </div>
+    <div class="rv-sum card">
+      <svg class="g" viewBox="0 0 48 48" aria-hidden="true"><path fill="#4285F4" d="M45 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2.1 5-4.4 6.6v5.5h7.1c4.2-3.9 6.5-9.6 6.5-16.1z"/><path fill="#34A853" d="M24 46c5.9 0 10.9-2 14.5-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.4 2.1-5.7 0-10.6-3.9-12.3-9.1H4.4v5.7C8 41 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.7 28.1c-.4-1.3-.7-2.7-.7-4.1s.3-2.8.7-4.1v-5.7H4.4C2.9 17.1 2 20.4 2 24s.9 6.9 2.4 9.8l7.3-5.7z"/><path fill="#EA4335" d="M24 10.8c3.2 0 6.1 1.1 8.4 3.3l6.3-6.3C34.9 4.2 29.9 2 24 2 15.4 2 8 7 4.4 14.2l7.3 5.7c1.7-5.2 6.6-9.1 12.3-9.1z"/></svg>
+      <div><b class="rv-score">（評分）</b> <span class="rv-stars">★★★★★</span><small>Google 評價（則數）・長野玩家-旅行麵包</small></div>
+    </div>
+    <div class="reviews">
+        <article class="card review">
+          <div class="rv-top"><span class="rv-av">範</span><div><b>（學員名稱）</b><small>（日期）・Google 評價</small></div></div>
+          <div class="rv-stars" aria-label="5 顆星">★★★★★</div>
+          <p>（這裡放學員在 Google 上的評價內容。請提供真實評價，我再替換。）</p>
+        </article>
+        <article class="card review">
+          <div class="rv-top"><span class="rv-av">範</span><div><b>（學員名稱）</b><small>（日期）・Google 評價</small></div></div>
+          <div class="rv-stars" aria-label="5 顆星">★★★★★</div>
+          <p>（這裡放學員在 Google 上的評價內容。請提供真實評價，我再替換。）</p>
+        </article>
+        <article class="card review">
+          <div class="rv-top"><span class="rv-av">範</span><div><b>（學員名稱）</b><small>（日期）・Google 評價</small></div></div>
+          <div class="rv-stars" aria-label="5 顆星">★★★★★</div>
+          <p>（這裡放學員在 Google 上的評價內容。請提供真實評價，我再替換。）</p>
+        </article>
     </div>
   </section>
 
