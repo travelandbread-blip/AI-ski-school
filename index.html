@@ -772,10 +772,16 @@
   /* Coaches */
   .coaches{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
   .coach{padding:22px;text-align:center}
-  .philo{text-align:center;margin:56px auto 0;max-width:760px}
-  .philo-en{font-size:26px;font-weight:800;letter-spacing:3px;color:var(--navy)}
-  .philo-zh{margin-top:6px;color:var(--muted);font-size:17px;letter-spacing:1px}
-  @media(max-width:640px){.philo{margin-top:36px}.philo-en{font-size:20px;letter-spacing:1.5px}.philo-zh{font-size:15px}}
+  .philo{text-align:center;margin:64px auto 0;max-width:780px;padding:40px 32px;background:var(--white);border:1px solid var(--line);border-radius:16px}
+  .philo-eyebrow{display:inline-block;font-size:13px;letter-spacing:3px;color:var(--blue);font-weight:700;background:var(--ice);border-radius:20px;padding:3px 14px}
+  .philo h2.philo-en{font-size:34px;font-weight:800;letter-spacing:4px;color:var(--navy);margin-top:12px}
+  .philo-tag{margin-top:4px;color:var(--blue);font-weight:600;letter-spacing:2px}
+  .philo-body{margin-top:22px;color:var(--text);font-size:16px;line-height:1.9}
+  .philo-body p+p{margin-top:10px}
+  .philo-lead{font-size:20px;font-weight:700;color:var(--navy)}
+  .philo-end{margin-top:24px;padding-top:20px;border-top:1px dashed var(--line);color:var(--navy);font-weight:600}
+  .philo-end b{display:block;letter-spacing:4px;font-size:15px;color:var(--blue);margin-bottom:4px}
+  @media(max-width:640px){.philo{margin-top:36px;padding:28px 18px}.philo h2.philo-en{font-size:26px;letter-spacing:2px}.philo-body{font-size:15px;text-align:left}.philo-lead{text-align:center;font-size:18px}}
 
   .avatar{width:120px;height:120px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:32px;color:var(--white);font-weight:700;object-fit:cover}
   .coach h3{font-size:18px}
@@ -977,9 +983,17 @@
   </div>
 
   <!-- 教學理念 -->
-  <section class="philo" aria-label="我們的教學理念">
-    <p class="philo-en">Learn. Explore. Keep Skiing.</p>
-    <p class="philo-zh">學習、探索、不斷滑雪，就是我們的理念。</p>
+  <section class="philo" id="philosophy">
+    <span class="philo-eyebrow">教學理念</span>
+    <h2 class="philo-en">SKI YOUR WAY</h2>
+    <p class="philo-tag">Learn. Explore. Keep Skiing.</p>
+    <div class="philo-body">
+      <p class="philo-lead">每個人都有屬於自己的滑雪之路。</p>
+      <p>有人第一次踏上雪地，有人想突破自己的技術，也有人只是單純享受在山裡滑雪的時光。</p>
+      <p>滑雪不需要比較，也沒有一定要達到的進度。</p>
+      <p>我們希望透過專業、安全且有溫度的教學，陪伴每一位學員按照自己的步調學習，建立信心，享受探索雪地的樂趣。</p>
+    </div>
+    <p class="philo-end"><b>SKI YOUR WAY</b>走在滑雪的路上，滑出屬於自己的路。</p>
   </section>
 
   <!-- 滑雪課程 -->
