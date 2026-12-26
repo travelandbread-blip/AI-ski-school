@@ -867,6 +867,8 @@
   .menu-panel .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding-top:16px;padding-bottom:18px}
   .menu-panel a{padding:12px 16px;border-radius:10px;background:var(--ice);color:var(--navy);font-weight:700}
   .menu-panel a:hover{background:var(--navy);color:#fff}
+  .menu-panel a.menu-line{background:#06C755;color:#fff;grid-column:1/-1;text-align:center}
+  .menu-panel a.menu-line:hover{background:#05a648}
   @media(max-width:640px){.menu-panel .wrap{grid-template-columns:1fr 1fr}.brand svg{display:none}.brand-sub{display:none}.brand-name{font-size:17px;white-space:nowrap;line-height:1.2}.bn-en{display:block;font-size:12px;letter-spacing:2px;color:var(--blue)}.nav{gap:10px}.btn-line{padding:8px 10px;font-size:13px}}
 
   @media(max-width:900px){
@@ -963,6 +965,7 @@
       <a href="#safety">滑雪安全</a>
       <a href="#resorts">滑雪場介紹</a>
       <a href="#tips">滑雪小知識</a>
+      <a class="menu-line" href="https://line.me/R/ti/p/@travelandbread" target="_blank" rel="noopener">課程報名（LINE 官方帳號）</a>
     </div>
   </nav>
 </header>
