@@ -627,6 +627,11 @@
   .js .coach .bio.open::after{display:none}
   .bio-more{display:none;background:none;border:0;color:var(--blue);font-weight:700;font-size:13px;margin-top:8px;cursor:pointer;font-family:inherit}
   .js .bio-more{display:inline-block}
+  .hero-badges{flex-direction:column;align-items:flex-start;gap:10px}
+  .badge-row{display:flex;gap:10px;flex-wrap:wrap}
+  .hero-badges span{max-width:100%}
+  @media(max-width:340px){.brand-name{font-size:15px}.lang-switch{padding:5px 9px}}
+  @media(max-width:420px){.hero-badges,.badge-row{gap:6px}.hero-badges span{font-size:12px;padding:4px 8px}}
 </style>
 <style>
   .hero-copy,.hero-copy p{letter-spacing:0}
@@ -690,7 +695,8 @@
       <p>We are here to help you learn with confidence, explore freely, and find your own way on the snow.</p>
     </div>
     <div class="hero-badges">
-      <span>Ski &amp; Snowboard lessons</span><span>Authorized ski school at Hakuba Norikura &amp; Hakuba Tsugaike</span><span>NZSIA・CSIA・SBINZ・CASI certified instructors</span><span>Lessons in English &amp; Chinese</span><span>Small groups of 1:4 or fewer</span>
+      <div class="badge-row"><span>Ski &amp; Snowboard lessons</span><span>Lessons in English &amp; Chinese</span><span>Small groups of 1:4 or fewer</span></div>
+      <div class="badge-row"><span>Authorized ski school at Hakuba Norikura &amp; Hakuba Tsugaike</span><span>NZSIA・CSIA・SBINZ・CASI certified instructors</span></div>
     </div>
     <div class="hero-cta">
       <a class="primary" href="#courses">Lessons &amp; Prices</a>

@@ -995,6 +995,11 @@
   .js .coach .bio.open::after{display:none}
   .bio-more{display:none;background:none;border:0;color:var(--blue);font-weight:700;font-size:13px;margin-top:8px;cursor:pointer;font-family:inherit}
   .js .bio-more{display:inline-block}
+  .hero-badges{flex-direction:column;align-items:flex-start;gap:10px}
+  .badge-row{display:flex;gap:10px;flex-wrap:wrap}
+  .hero-badges span{max-width:100%}
+  @media(max-width:340px){.brand-name{font-size:15px}.lang-switch{padding:5px 9px}}
+  @media(max-width:420px){.hero-badges,.badge-row{gap:6px}.hero-badges span{font-size:12px;padding:4px 8px}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -1056,7 +1061,8 @@
       <p>陪你安心學習、自在探索，走在屬於自己的滑雪路上。</p>
     </div>
     <div class="hero-badges">
-      <span>單板・雙板教學</span><span>白馬乘鞍・白馬栂池滑雪場認可滑雪學校</span><span>NZSIA・CSIA・SBINZ・CASI 國際證照教練</span><span>中英文教學</span><span>1:4 以內小班制</span>
+      <div class="badge-row"><span>單板・雙板教學</span><span>中英文教學</span><span>1:4 以內小班制</span></div>
+      <div class="badge-row"><span>白馬乘鞍・白馬栂池滑雪場認可滑雪學校</span><span>NZSIA・CSIA・SBINZ・CASI 國際證照教練</span></div>
     </div>
     <div class="hero-cta">
       <a class="primary" href="#courses">查看課程與價格</a>
