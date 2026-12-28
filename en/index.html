@@ -17,7 +17,7 @@
 <meta name="geo.placename" content="Hakuba, Nagano, Japan">
 <link rel="alternate" type="text/plain" href="https://ski-lesson.sukiontheway.com/llms.txt" title="LLM summary">
 <meta name="theme-color" content="#0f3b5f">
-<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SKI YOUR WAY Hakuba Snow School">
@@ -512,6 +512,8 @@
     .cta{flex-direction:column;text-align:center}
     footer .wrap{grid-template-columns:1fr}
   }
+  .brand{flex-shrink:0}
+  nav ul{gap:12px;font-size:14px}
   @media(max-width:1300px){nav ul{display:none}}
   .lang-switch{border:1.5px solid var(--navy);color:var(--navy);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:700;white-space:nowrap;flex-shrink:0}
   .lang-switch:hover{background:var(--navy);color:#fff}
@@ -519,6 +521,9 @@
   .menu-panel a.menu-wa{background:#25D366;color:#fff;grid-column:1/-1;text-align:center}
   .menu-panel a.menu-wa:hover{background:#1da851}
   .detail-body .btn-line.big{margin-right:10px}
+  .brand-logo{height:36px;width:auto;display:block;flex-shrink:0}
+  .f-logo{display:block;width:200px;height:auto;margin-bottom:14px}
+  @media(max-width:640px){.brand-logo{display:none}}
 </style>
 <style>
   .hero-copy,.hero-copy p{letter-spacing:0}
@@ -533,10 +538,7 @@
     <div class="left">
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button>
     <a class="brand" href="#top">
-      <svg width="50" height="38" viewBox="0 0 52 40" fill="none" stroke="#0f3b5f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-        <path d="M2 36 L18 10 L26 22 L34 6 L50 36"/><path d="M30 13 L34 6 L38 13"/>
-        <path d="M8 38 Q26 30 46 38" stroke="#1f6fa8" stroke-width="2"/>
-      </svg>
+      <img class="brand-logo" src="../assets/img/logo-mark.png" width="53" height="36" alt="SKI YOUR WAY Logo">
       <div>
         <div class="brand-name"><span class="bn-en">SKI YOUR WAY</span> Hakuba Snow School</div>
         <div class="brand-sub">Learn. Explore. Keep Skiing.</div>
@@ -874,7 +876,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>SKI YOUR WAY</b><span class="f-brand">HAKUBA SNOW SCHOOL</span><span class="f-brand" lang="zh-Hant">走在滑雪的路上・白馬中文滑雪學校</span><span class="f-tag">Learn. Explore. Keep Skiing.</span>Learn with confidence, explore freely, and find your own way on the snow.</div>
+    <div><img class="f-logo" src="../assets/img/logo-white.png" width="218" height="67" alt="SKI YOUR WAY HAKUBA SNOW SCHOOL" loading="lazy"><span class="f-brand" lang="zh-Hant">走在滑雪的路上・白馬中文滑雪學校</span><span class="f-tag">Learn. Explore. Keep Skiing.</span>Learn with confidence, explore freely, and find your own way on the snow.</div>
     <div><b>More</b><a href="https://sukiontheway.com/" target="_blank" rel="noopener">Blog (Chinese) sukiontheway.com</a><br><a href="https://www.instagram.com/simon_sukiontheway/" target="_blank" rel="noopener">Instagram @simon_sukiontheway</a><br><a href="https://www.facebook.com/sukiontheway" target="_blank" rel="noopener">Facebook</a><br><a href="../" hreflang="zh-Hant" lang="zh-Hant">中文版</a></div>
     <div><b>Operated by</b>Travel and Bread LLC (合同會社)<br>LINE Official Account: @travelandbread<br>WhatsApp: <a href="https://wa.me/818023917229" target="_blank" rel="noopener">+81-80-2391-7229</a><br>Email: <a href="mailto:travelandbread@gmail.com">travelandbread@gmail.com</a></div>
   </div>

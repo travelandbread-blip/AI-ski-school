@@ -20,7 +20,7 @@
 <meta name="ICBM" content="36.6982, 137.8619">
 <link rel="alternate" type="text/plain" href="https://ski-lesson.sukiontheway.com/llms.txt" title="LLM summary">
 <meta name="theme-color" content="#0f3b5f">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SKI YOUR WAY 走在滑雪的路上">
@@ -52,7 +52,7 @@
    "白馬中文滑雪學校"
   ],
   "url": "https://ski-lesson.sukiontheway.com/",
-  "logo": "https://ski-lesson.sukiontheway.com/assets/img/apple-touch-icon.png",
+  "logo": "https://ski-lesson.sukiontheway.com/assets/img/logo.png",
   "slogan": "Learn. Explore. Keep Skiing.",
   "description": "白馬乘鞍・白馬栂池滑雪場認可滑雪學校。日本白馬在地中文滑雪教練團隊，提供 Ski 雙板、Snowboard 單板、私人滑雪課程、兒童及初學者教學。由具專業證照的教練指導，陪伴你安心享受白馬滑雪旅行。 教學理念：Learn. Explore. Keep Skiing.——學習、探索、不斷滑雪。",
   "email": "travelandbread@gmail.com",
@@ -966,6 +966,8 @@
     .cta{flex-direction:column;text-align:center}
     footer .wrap{grid-template-columns:1fr}
   }
+  .brand{flex-shrink:0}
+  nav ul{gap:12px;font-size:14px}
   @media(max-width:1300px){nav ul{display:none}}
   .lang-switch{border:1.5px solid var(--navy);color:var(--navy);border-radius:8px;padding:6px 12px;font-size:14px;font-weight:700;white-space:nowrap;flex-shrink:0}
   .lang-switch:hover{background:var(--navy);color:#fff}
@@ -973,6 +975,9 @@
   .menu-panel a.menu-wa{background:#25D366;color:#fff;grid-column:1/-1;text-align:center}
   .menu-panel a.menu-wa:hover{background:#1da851}
   .detail-body .btn-line.big{margin-right:10px}
+  .brand-logo{height:36px;width:auto;display:block;flex-shrink:0}
+  .f-logo{display:block;width:200px;height:auto;margin-bottom:14px}
+  @media(max-width:640px){.brand-logo{display:none}}
 </style>
 </head>
 <body>
@@ -982,10 +987,7 @@
     <div class="left">
       <button class="menu-btn" id="menuBtn" aria-label="開啟選單" aria-expanded="false" aria-controls="menuPanel"><span></span><span></span><span></span></button>
     <a class="brand" href="#top">
-      <svg width="50" height="38" viewBox="0 0 52 40" fill="none" stroke="#0f3b5f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
-        <path d="M2 36 L18 10 L26 22 L34 6 L50 36"/><path d="M30 13 L34 6 L38 13"/>
-        <path d="M8 38 Q26 30 46 38" stroke="#1f6fa8" stroke-width="2"/>
-      </svg>
+      <img class="brand-logo" src="assets/img/logo-mark.png" width="53" height="36" alt="SKI YOUR WAY Logo">
       <div>
         <div class="brand-name"><span class="bn-en">SKI YOUR WAY</span> 白馬中文滑雪學校</div>
         <div class="brand-sub">走在滑雪的路上</div>
@@ -1344,7 +1346,7 @@
 
 <footer>
   <div class="wrap">
-    <div><b>白馬中文滑雪學校</b><span class="f-brand">SKI YOUR WAY・HAKUBA SNOW SCHOOL</span><span class="f-brand">走在滑雪的路上</span><span class="f-tag">Learn. Explore. Keep Skiing.</span>陪你安心學習、自在探索，走在屬於自己的滑雪路上。</div>
+    <div><img class="f-logo" src="assets/img/logo-white.png" width="218" height="67" alt="SKI YOUR WAY HAKUBA SNOW SCHOOL" loading="lazy"><b>白馬中文滑雪學校</b><span class="f-brand">走在滑雪的路上</span><span class="f-tag">Learn. Explore. Keep Skiing.</span>陪你安心學習、自在探索，走在屬於自己的滑雪路上。</div>
     <div><b>更多內容</b><a href="https://sukiontheway.com/" target="_blank" rel="noopener">部落格 sukiontheway.com</a><br><a href="https://www.instagram.com/simon_sukiontheway/" target="_blank" rel="noopener">Instagram @simon_sukiontheway</a><br><a href="https://www.facebook.com/sukiontheway" target="_blank" rel="noopener">Facebook 走在滑雪的路上</a></div>
     <div><b>營運公司</b>Travel and Bread 合同會社<br>官方 LINE：@travelandbread<br>WhatsApp：<a href="https://wa.me/818023917229" target="_blank" rel="noopener">+81-80-2391-7229</a><br>Email：<a href="mailto:travelandbread@gmail.com">travelandbread@gmail.com</a></div>
   </div>
