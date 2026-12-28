@@ -977,7 +977,26 @@
   .brand-logo{height:36px;width:auto;display:block;flex-shrink:0}
   .f-logo{display:block;width:200px;height:auto;margin-bottom:14px}
   @media(max-width:640px){.brand-logo{display:none}}
+  /* hero v2 */
+  .hero-title .ht-main{font-size:.6em;letter-spacing:4px;font-weight:800;margin-top:20px}
+  .hero-title .ht-points{font-size:22px;letter-spacing:2px;font-weight:700;margin-top:8px;color:#ffd79a}
+  .hero-cta{flex-wrap:wrap}
+  .hero-cta .cta-line{background:var(--line-green);color:#fff}
+  .hero-cta .cta-wa{background:#25D366;color:#fff}
+  @media(max-width:640px){.hero-title .ht-main{font-size:26px;letter-spacing:2px}.hero-title .ht-points{font-size:16px;letter-spacing:1px}
+    .hero-cta{gap:10px}.hero-cta a{padding:12px 8px;text-align:center;white-space:nowrap;font-size:14px}.hero-cta .primary{flex:1 1 100%}.hero-cta .cta-line,.hero-cta .cta-wa{flex:1 1 0}}
+  /* coach tags + expandable bio */
+  .ctags{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:8px}
+  .ctags li{background:#fff1dc;color:#8a4b00;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px}
+  .coach .bio p{line-height:1.7}
+  .js .coach .bio{max-height:112px;overflow:hidden;position:relative}
+  .js .coach .bio::after{content:"";position:absolute;left:0;right:0;bottom:0;height:40px;background:linear-gradient(rgba(255,255,255,0),#fff)}
+  .js .coach .bio.open{max-height:none}
+  .js .coach .bio.open::after{display:none}
+  .bio-more{display:none;background:none;border:0;color:var(--blue);font-weight:700;font-size:13px;margin-top:8px;cursor:pointer;font-family:inherit}
+  .js .bio-more{display:inline-block}
 </style>
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 
@@ -1030,18 +1049,17 @@
 <section class="hero" id="top">
   <div class="wrap hero-inner">
     <span class="eyebrow">長野・白馬 ｜ 雪季 12 月中～3 月底</span>
-    <h1 class="hero-title"><span class="ht-en">SKI YOUR WAY</span><span class="ht-sub">HAKUBA SNOW SCHOOL</span><span class="hero-tag">Learn. Explore. Keep Skiing.</span><span class="ht-zh">走在滑雪的路上</span><span class="ht-pre">白馬中文滑雪學校</span></h1>
+    <h1 class="hero-title"><span class="ht-en">SKI YOUR WAY</span><span class="hero-tag">Learn. Explore. Keep Skiing.</span><span class="ht-main">白馬中文滑雪學校</span><span class="ht-points">單板・雙板 ｜ 1 對 1～4 人私人課程</span></h1>
     <div class="hero-copy">
-      <p>從第一次穿上雪鞋，到自在地滑行於雪道上，每個人都有自己的滑雪旅程。</p>
-      <p>由專業證照的中文教練提供小班制教學，無論是 SKI 雙板或 Snowboard 單板，從零基礎入門到進階技巧，都能依照自己的步調學習。</p>
-      <p>陪你安心學習、自在探索，走在屬於自己的滑雪路上。</p>
+      <p>國際證照教練中英文教學，從第一次滑雪到進階技巧，依照你的步調安心學習。</p>
     </div>
     <div class="hero-badges">
-      <span>白馬乘鞍・白馬栂池滑雪場認可滑雪學校</span><span>NZSIA・CSIA・SBINZ・CASI 國際證照教練</span><span>中英文教學</span><span>最多 1:4 小班制</span>
+      <span>白馬乘鞍・白馬栂池滑雪場認可滑雪學校</span><span>NZSIA・CSIA・SBINZ・CASI 國際證照教練</span><span>1:4 以內小班制</span>
     </div>
     <div class="hero-cta">
-      <a class="primary" href="#courses">查看滑雪課程</a>
-      <a class="ghost" href="#flow">報名流程</a>
+      <a class="primary" href="#courses">查看課程與價格</a>
+      <a class="cta-line" href="https://line.me/R/ti/p/@travelandbread" target="_blank" rel="noopener">LINE 預約諮詢</a>
+      <a class="cta-wa" href="https://wa.me/818023917229" target="_blank" rel="noopener">WhatsApp 預約諮詢</a>
     </div>
   </div>
 </section>
@@ -1140,37 +1158,37 @@
         <img class="avatar" src="assets/img/coach-simon.jpg" alt="Simon 教練" loading="lazy">
         <h3>Simon</h3><small>SKI / SB</small>
         <ul class="certs"><li>紐西蘭雙板指導教練 NZSIA Lv2</li><li>紐西蘭單板指導教練 SBINZ Lv1</li><li>紐西蘭雙板 Children Teach Lv1</li><li>紐西蘭雙板 Free Ski Lv1</li></ul>
-        <p>從小接觸各式運動，很明白初學者第一次滑雪時會遇到各式問題與障礙，課程中將協助引導學員能夠在安全中學習，並且多多嘗試各式動作。可能會跌倒、可能會失敗，但滑雪就是不斷 Try and Error，讓我們一起學好滑雪吧！</p>
+        <ul class="ctags"><li>雙板進階</li><li>兒童教學</li><li>初學者</li><li>Freeski</li></ul><div class="bio"><p>從小接觸各式運動，很明白初學者第一次滑雪時會遇到各式問題與障礙，課程中將協助引導學員能夠在安全中學習，並且多多嘗試各式動作。可能會跌倒、可能會失敗，但滑雪就是不斷 Try and Error，讓我們一起學好滑雪吧！</p></div><button class="bio-more" type="button" aria-expanded="false">閱讀完整介紹</button>
       </article>
       <article class="card coach">
         <img class="avatar" src="assets/img/coach-agan.jpg" alt="阿肝 教練" loading="lazy">
         <h3>阿肝</h3><small>SKI / SB</small>
         <ul class="certs"><li>加拿大雙板指導教練 CSIA Lv2</li><li>加拿大單板指導教練 CASI Lv1</li><li>美東雙板指導員 PSIA Lv1</li></ul>
-        <p>我接觸滑雪運動相當久，也遠渡歐洲滑雪。冬季教滑雪，夏季則是 SUP／馬術老師，並在新竹小叮噹教滑雪。在日本教滑雪經歷也相當豐富，曾在白馬、二世谷、Tomamu 等多地教學。</p><p>滑雪是大朋友小朋友皆能同樂的運動，有專業教練指導下，相信大家都能感受滑雪樂趣，歡迎大家來白馬找我學滑雪。</p>
+        <ul class="ctags"><li>雙板進階</li><li>親子教學</li><li>單板</li></ul><div class="bio"><p>我接觸滑雪運動相當久，也遠渡歐洲滑雪。冬季教滑雪，夏季則是 SUP／馬術老師，並在新竹小叮噹教滑雪。在日本教滑雪經歷也相當豐富，曾在白馬、二世谷、Tomamu 等多地教學。</p><p>滑雪是大朋友小朋友皆能同樂的運動，有專業教練指導下，相信大家都能感受滑雪樂趣，歡迎大家來白馬找我學滑雪。</p></div><button class="bio-more" type="button" aria-expanded="false">閱讀完整介紹</button>
       </article>
       <article class="card coach">
         <img class="avatar" src="assets/img/coach-xiaoqiang.jpg" alt="小強 教練" loading="lazy">
         <h3>小強</h3><small>SKI / SB</small>
         <ul class="certs"><li>加拿大雙板指導員 CSIA Lv1</li><li>加拿大單板指導員 CASI Lv1</li></ul>
-        <p>自 2012 年在美國初次接觸滑雪以來，這項運動深深吸引了我，並開啟了我對雪地世界的熱愛與探索。每年冬季，我於日本擔任滑雪教練，持續分享戶外運動的熱情與經驗。</p><p>我曾在日本的白馬、手稻、留壽都等滑雪勝地教學，擁有豐富的實地指導經驗。課程中我重視安全與體驗，鼓勵學員勇於嘗試、從中學習，期望每一位學生都能在穩健的基礎上，享受滑雪所帶來的樂趣與成就感。</p>
+        <ul class="ctags"><li>初學者</li><li>打好基礎</li></ul><div class="bio"><p>自 2012 年在美國初次接觸滑雪以來，這項運動深深吸引了我，並開啟了我對雪地世界的熱愛與探索。每年冬季，我於日本擔任滑雪教練，持續分享戶外運動的熱情與經驗。</p><p>我曾在日本的白馬、手稻、留壽都等滑雪勝地教學，擁有豐富的實地指導經驗。課程中我重視安全與體驗，鼓勵學員勇於嘗試、從中學習，期望每一位學生都能在穩健的基礎上，享受滑雪所帶來的樂趣與成就感。</p></div><button class="bio-more" type="button" aria-expanded="false">閱讀完整介紹</button>
       </article>
       <article class="card coach">
         <img class="avatar" src="assets/img/coach-juju.jpg" alt="Juju 教練" loading="lazy">
         <h3>Juju</h3><small>SB</small>
         <ul class="certs"><li>紐西蘭單板指導教練 SBINZ Lv1</li></ul>
-        <p>第一次接觸滑雪，是 10 年前在北海道工作時。說實話，我是運動神經不太行又膽子小的那種人，新手階段只有一個字：「慘」，每個小小的進步，都是用無數次跌倒和練習換來的。但也因克服並突破自己，我愛上了滑雪。親身經歷過初學者的各種卡關與挫折，我特別能理解新手在入門階段可能會遇到的困難，也知道該怎麼陪你一起克服。</p><p>我教學的風格是：溫柔、有耐心、但也會要求。我不會照本宣科，而是依照每位學員的狀況調整步調，幫助你安全、有效率地進步。如果你擔心教練會很兇，請放心～我應該是你遇過最溫柔又最愛笑的教練了（但該練的還是要練喔 笑）！歡迎來找我一起滑雪，一起突破自我吧！</p>
+        <ul class="ctags"><li>單板</li><li>初學者</li><li>溫柔耐心</li></ul><div class="bio"><p>第一次接觸滑雪，是 10 年前在北海道工作時。說實話，我是運動神經不太行又膽子小的那種人，新手階段只有一個字：「慘」，每個小小的進步，都是用無數次跌倒和練習換來的。但也因克服並突破自己，我愛上了滑雪。親身經歷過初學者的各種卡關與挫折，我特別能理解新手在入門階段可能會遇到的困難，也知道該怎麼陪你一起克服。</p><p>我教學的風格是：溫柔、有耐心、但也會要求。我不會照本宣科，而是依照每位學員的狀況調整步調，幫助你安全、有效率地進步。如果你擔心教練會很兇，請放心～我應該是你遇過最溫柔又最愛笑的教練了（但該練的還是要練喔 笑）！歡迎來找我一起滑雪，一起突破自我吧！</p></div><button class="bio-more" type="button" aria-expanded="false">閱讀完整介紹</button>
       </article>
       <article class="card coach">
         <img class="avatar" src="assets/img/coach-xiaohei.jpg" alt="小黑 教練" loading="lazy">
         <h3>小黑</h3><small>SKI / SB</small>
         <ul class="certs"><li>加拿大雙板指導員 CSIA Lv1</li><li>加拿大單板指導員 CASI Lv1</li></ul>
-        <p>我是小黑！就像我的名字一樣，從小皮膚就沒白過。一開始單純覺得滑雪很帥，沒想到嘗試第二次後，就深深愛上在雪場上自由控制方向與速度的快感。為了帶給學生更豐富的知識與精確的動作指導，目前我也持續不斷地自我訓練與精進。</p><p>我熱愛各種戶外運動，過去擁有豐富的幼兒體能教學經驗，因此很懂得用小朋友喜歡的模式來吸引他們的注意力，讓孩子們在充滿樂趣的氛圍中學會滑雪。我特別喜歡帶領小朋友與滑雪新手踏出第一步，滑雪一點都不遙遠，它是個充滿歡樂且平易近人的運動！</p><p>教學足跡：越後湯澤、北海道二世谷、山形藏王、青森。</p>
+        <ul class="ctags"><li>兒童教學</li><li>初學者</li></ul><div class="bio"><p>我是小黑！就像我的名字一樣，從小皮膚就沒白過。一開始單純覺得滑雪很帥，沒想到嘗試第二次後，就深深愛上在雪場上自由控制方向與速度的快感。為了帶給學生更豐富的知識與精確的動作指導，目前我也持續不斷地自我訓練與精進。</p><p>我熱愛各種戶外運動，過去擁有豐富的幼兒體能教學經驗，因此很懂得用小朋友喜歡的模式來吸引他們的注意力，讓孩子們在充滿樂趣的氛圍中學會滑雪。我特別喜歡帶領小朋友與滑雪新手踏出第一步，滑雪一點都不遙遠，它是個充滿歡樂且平易近人的運動！</p><p>教學足跡：越後湯澤、北海道二世谷、山形藏王、青森。</p></div><button class="bio-more" type="button" aria-expanded="false">閱讀完整介紹</button>
       </article>
       <article class="card coach">
         <img class="avatar" src="assets/img/coach-evan.jpg" alt="Evan 教練" loading="lazy">
         <h3>Evan</h3><small>SB</small>
         <ul class="certs"><li>加拿大單板指導員 CASI Lv1</li></ul>
-        <p>從第一次嘗試單板滑雪後就徹底愛上這項運動，希望能讓身邊朋友可以在安全的環境下學習滑雪、愛上滑雪而去考取滑雪指導員資格。</p><p>接觸滑雪多年，一路走來在學習的路上，也是跌跌撞撞經歷不少挫折。所以致力於讓學員能在安心安全的狀態下，用適合自己的方式挑戰滑雪，並從此愛上滑雪！</p>
+        <ul class="ctags"><li>單板</li><li>初學者</li></ul><div class="bio"><p>從第一次嘗試單板滑雪後就徹底愛上這項運動，希望能讓身邊朋友可以在安全的環境下學習滑雪、愛上滑雪而去考取滑雪指導員資格。</p><p>接觸滑雪多年，一路走來在學習的路上，也是跌跌撞撞經歷不少挫折。所以致力於讓學員能在安心安全的狀態下，用適合自己的方式挑戰滑雪，並從此愛上滑雪！</p></div><button class="bio-more" type="button" aria-expanded="false">閱讀完整介紹</button>
       </article>
     </div>
   </section>
@@ -1368,6 +1386,11 @@
   const open=()=>{if(location.hash==='#course-detail'){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'})}};
   for(const a of document.querySelectorAll('.js-detail'))a.addEventListener('click',e=>{e.preventDefault();d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});try{history.replaceState(null,'','#course-detail')}catch(_){}});
   addEventListener('hashchange',open);open();
+}
+</script>
+<script>
+{
+  for(const b of document.querySelectorAll(".bio-more"))b.addEventListener("click",()=>{const bio=b.previousElementSibling;const o=bio.classList.toggle("open");b.setAttribute("aria-expanded",o);b.textContent=o?"收合介紹":"閱讀完整介紹"})
 }
 </script>
 </body>
