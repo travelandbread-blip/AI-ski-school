@@ -648,6 +648,14 @@
   .hero-badges span{max-width:100%}
   @media(max-width:340px){.brand-name{font-size:15px}.lang-switch{padding:5px 9px}}
   @media(max-width:420px){.hero-badges,.badge-row{gap:6px}.hero-badges span{font-size:12px;padding:4px 8px}}
+  .philo{max-width:1040px}
+  .philo-body{max-width:700px;margin-left:auto;margin-right:auto}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px;text-align:left}
+  .pillar{background:var(--ice);border-radius:12px;padding:22px 20px}
+  .pillar h3{font-size:22px;font-weight:800;color:var(--navy);letter-spacing:1px}
+  .pillar-sub{color:var(--blue);font-weight:700;font-size:14px;letter-spacing:1px;margin-top:2px}
+  .pillar p:not(.pillar-sub){font-size:14.5px;line-height:1.8;color:var(--text);margin-top:10px}
+  @media(max-width:860px){.pillars{grid-template-columns:1fr}}
 </style>
 <style>
   .hero-copy,.hero-copy p{letter-spacing:0}
@@ -741,8 +749,12 @@
     <div class="philo-body">
       <p class="philo-lead">Everyone has their own path on the snow.</p>
       <p>Some are stepping onto snow for the first time, some want to push their technique further, and some simply love spending time skiing in the mountains.</p>
-      <p>Skiing is not a competition, and there is no pace you have to keep.</p>
       <p>Through professional, safe and caring instruction, we help every student learn at their own pace, build confidence, and enjoy exploring the snow.</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><h3 lang="en">Learn.</h3><p class="pillar-sub">Build your foundations</p><p>Skiing is more than learning movements. It is about understanding the connection between your body and your skis or board. Step-by-step teaching builds solid fundamentals, safety awareness and real control.</p></div>
+      <div class="pillar"><h3 lang="en">Explore.</h3><p class="pillar-sub">Adapt to change</p><p>Snow, terrain and conditions change every day. Even the same run can feel different each time.</p><p>By exploring different snow, terrain and ways of riding, you learn to read the mountain, adapt, and find the style that suits you.</p></div>
+      <div class="pillar"><h3 lang="en">Keep Skiing.</h3><p class="pillar-sub">Keep riding, enjoy the snow</p><p>Skiing is not about being perfect. It is an ongoing journey of learning, exploring and growing.</p><p>Whatever your level, age or riding style, we want every student to enjoy skiing and make it part of their life.</p></div>
     </div>
     <p class="philo-end"><b>SKI YOUR WAY</b>Find your own way on the snow.</p>
   </section>

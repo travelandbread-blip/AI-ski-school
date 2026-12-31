@@ -54,7 +54,7 @@
   "url": "https://ski-lesson.sukiontheway.com/",
   "logo": "https://ski-lesson.sukiontheway.com/assets/img/logo.png",
   "slogan": "Learn. Explore. Keep Skiing.",
-  "description": "白馬乘鞍・白馬栂池滑雪場認可滑雪學校。日本白馬在地中文滑雪教練團隊，提供 Ski 雙板、Snowboard 單板、私人滑雪課程、兒童及初學者教學。由具專業證照的教練指導，陪伴你安心享受白馬滑雪旅行。 教學理念：Learn. Explore. Keep Skiing.——學習、探索、不斷滑雪。",
+  "description": "白馬乘鞍・白馬栂池滑雪場認可滑雪學校。日本白馬在地中文滑雪教練團隊，提供 Ski 雙板、Snowboard 單板、私人滑雪課程、兒童及初學者教學。由具專業證照的教練指導，陪伴你安心享受白馬滑雪旅行。 品牌理念：Learn. Explore. Keep Skiing.——學習・建立基礎、探索・適應變化、持續滑行・享受滑雪。",
   "email": "travelandbread@gmail.com",
   "telephone": "+81-80-2391-7229",
   "parentOrganization": {
@@ -1016,6 +1016,14 @@
   .hero-badges span{max-width:100%}
   @media(max-width:340px){.brand-name{font-size:15px}.lang-switch{padding:5px 9px}}
   @media(max-width:420px){.hero-badges,.badge-row{gap:6px}.hero-badges span{font-size:12px;padding:4px 8px}}
+  .philo{max-width:1040px}
+  .philo-body{max-width:700px;margin-left:auto;margin-right:auto}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px;text-align:left}
+  .pillar{background:var(--ice);border-radius:12px;padding:22px 20px}
+  .pillar h3{font-size:22px;font-weight:800;color:var(--navy);letter-spacing:1px}
+  .pillar-sub{color:var(--blue);font-weight:700;font-size:14px;letter-spacing:1px;margin-top:2px}
+  .pillar p:not(.pillar-sub){font-size:14.5px;line-height:1.8;color:var(--text);margin-top:10px}
+  @media(max-width:860px){.pillars{grid-template-columns:1fr}}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -1035,7 +1043,7 @@
     </div>
     <nav>
       <ul>
-        <li><a href="#philosophy">教學理念</a></li>
+        <li><a href="#philosophy">品牌理念</a></li>
         <li><a href="#courses">滑雪課程</a></li>
         <li><a href="#coaches">教練介紹</a></li>
         <li><a href="#intro">課程介紹</a></li>
@@ -1051,7 +1059,7 @@
   </div>
   <nav class="menu-panel" id="menuPanel" hidden>
     <div class="wrap">
-      <a href="#philosophy">教學理念</a>
+      <a href="#philosophy">品牌理念</a>
       <a href="#courses">滑雪課程</a>
       <a href="#course-detail" class="js-detail">完整課程資訊</a>
       <a href="#coaches">教練介紹</a>
@@ -1090,7 +1098,7 @@
 
 <main class="wrap">
   <div class="quick">
-    <a class="qcard qphilo" href="#philosophy"><svg viewBox="0 0 48 48"><path d="M24 40 C10 31 6 23 6 16 a9 9 0 0 1 18 -3 a9 9 0 0 1 18 3 c0 7 -4 15 -18 24z"/></svg><strong class="qt">教學理念</strong><small>SKI YOUR WAY</small></a>
+    <a class="qcard qphilo" href="#philosophy"><svg viewBox="0 0 48 48"><path d="M24 40 C10 31 6 23 6 16 a9 9 0 0 1 18 -3 a9 9 0 0 1 18 3 c0 7 -4 15 -18 24z"/></svg><strong class="qt">品牌理念</strong><small>SKI YOUR WAY</small></a>
     <a class="qcard" href="#courses"><svg viewBox="0 0 48 48"><circle cx="28" cy="8" r="4"/><path d="M26 14 L18 26 L28 30 L24 40"/><path d="M18 26 L12 34"/><path d="M8 42 L40 34"/></svg><strong class="qt">滑雪課程</strong><small>SKI / SB 私人課程</small></a>
     <a class="qcard" href="#coaches"><svg viewBox="0 0 48 48"><circle cx="24" cy="15" r="7"/><path d="M10 42 C10 30 38 30 38 42"/></svg><strong class="qt">教練介紹</strong><small>6 位證照教練</small></a>
     <a class="qcard" href="#intro"><svg viewBox="0 0 48 48"><rect x="10" y="6" width="28" height="36" rx="3"/><path d="M17 16 H31 M17 24 H31 M17 32 H25"/></svg><strong class="qt">課程介紹</strong><small>程度・學習內容</small></a>
@@ -1101,16 +1109,20 @@
     <a class="qcard" href="#tips"><svg viewBox="0 0 48 48"><path d="M24 6 a12 12 0 0 1 7 21.7 V33 H17 v-5.3 A12 12 0 0 1 24 6z"/><path d="M18 38 H30 M20 43 H28"/></svg><strong class="qt">滑雪小知識</strong><small>新手指南・交通</small></a>
   </div>
 
-  <!-- 教學理念 -->
+  <!-- 品牌理念 -->
   <section class="philo" id="philosophy">
-    <span class="philo-eyebrow">教學理念</span>
+    <span class="philo-eyebrow">品牌理念</span>
     <h2 class="philo-en">SKI YOUR WAY</h2>
     <p class="philo-tag">Learn. Explore. Keep Skiing.</p>
     <div class="philo-body">
       <p class="philo-lead">每個人都有屬於自己的滑雪之路。</p>
       <p>有人第一次踏上雪地，有人想突破自己的技術，也有人只是單純享受在山裡滑雪的時光。</p>
-      <p>滑雪不需要比較，也沒有一定要達到的進度。</p>
       <p>我們希望透過專業、安全且有溫度的教學，陪伴每一位學員按照自己的步調學習，建立信心，享受探索雪地的樂趣。</p>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><h3 lang="en">Learn.</h3><p class="pillar-sub">學習・建立基礎</p><p>滑雪不只是學習動作，而是理解身體與雪板之間的關係。透過循序漸進的教學，建立扎實的基本功、安全意識及自主控制能力。</p></div>
+      <div class="pillar"><h3 lang="en">Explore.</h3><p class="pillar-sub">探索・適應變化</p><p>每天的雪況、地形及環境都不一樣，即使是同一條雪道，也會帶來不同的滑行體驗。</p><p>透過探索不同的雪況、地形及滑行方式，培養獨立判斷與應變的能力，找到適合自己的滑行方式。</p></div>
+      <div class="pillar"><h3 lang="en">Keep Skiing.</h3><p class="pillar-sub">持續滑行・享受滑雪</p><p>滑雪不是一項需要追求完美的運動，而是一個持續學習、探索及成長的過程。</p><p>不論程度、年齡或滑行風格，我們希望每位學員都能享受滑雪，讓滑雪成為生活的一部分。</p></div>
     </div>
     <p class="philo-end"><b>SKI YOUR WAY</b>走在滑雪的路上，滑出屬於自己的路。</p>
   </section>
